@@ -28,7 +28,7 @@ DEFAULT_CACHE = Path("data/cache")
 DEFAULT_OUT = Path("data/run")
 DEFAULT_SUMMARY = Path("artefacts/summary.json")
 DEFAULT_SITE = Path("site")
-RUN_POLICY = "policy.json"
+CONSOLE_FILE = "console.json"
 
 
 def _fail(message: str) -> typer.Exit:
@@ -62,31 +62,26 @@ def run_cmd(
     except (MissingDataError, DataIntegrityError, PolicyError) as exc:
         raise _fail(str(exc)) from None
     result = run(scored, policy, Config(n_items=n_items, seed=seed), out_dir, n_train=n_train)
-    # the report renders clauses from the policy this run used, not the bundled default
-    (out_dir / RUN_POLICY).write_text(policy.model_dump_json(indent=2), encoding="utf-8")
     write_summary(result, summary)
-    typer.echo(f"wrote {summary} and {out_dir}/")
+    # the console sample is stored with the summary so the site renders from one run,
+    # built with this run's policy; retraining on another CPU can shift scores slightly
+    payload = console_payload(pl.read_parquet(out_dir / "items.parquet"), policy, seed=seed)
+    console = summary.with_name(CONSOLE_FILE)
+    console.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    typer.echo(f"wrote {summary}, {console} and {out_dir}/")
 
 
 @app.command("report")
 def report_cmd(
     summary: SummaryPath = DEFAULT_SUMMARY,
-    out_dir: OutDir = DEFAULT_OUT,
     site: Annotated[Path, typer.Option(help="Output folder for the static pages.")] = DEFAULT_SITE,
 ) -> None:
-    """Render the ops report and the review console."""
-    items_path = out_dir / "items.parquet"
-    if not summary.is_file() or not items_path.is_file():
+    """Render the ops report and the review console from a run's saved artefacts."""
+    console = summary.with_name(CONSOLE_FILE)
+    if not summary.is_file() or not console.is_file():
         raise _fail("no run outputs found; run `triagedesk run` first")
     s = read_summary(summary)
-    run_policy = out_dir / RUN_POLICY
-    if not run_policy.is_file():
-        raise _fail(f"{run_policy} not found; rerun `triagedesk run` so the report uses its policy")
-    try:
-        policy = load_policy(run_policy)
-    except PolicyError as exc:
-        raise _fail(str(exc)) from None
-    payload = console_payload(pl.read_parquet(items_path), policy, seed=s.manifest.seed)
+    payload = json.loads(console.read_text(encoding="utf-8"))
     for page in build_site(s, payload, site):
         typer.echo(f"wrote {page}")
 

@@ -91,9 +91,7 @@ def test_readme_block_is_rewritten(outputs: tuple[Summary, Path], tmp_path: Path
 
 def test_cli_report_and_readme_need_a_run(tmp_path: Path) -> None:
     runner = CliRunner()
-    r = runner.invoke(
-        app, ["report", "--summary", str(tmp_path / "x.json"), "--out-dir", str(tmp_path)]
-    )
+    r = runner.invoke(app, ["report", "--summary", str(tmp_path / "x.json")])
     assert r.exit_code == 2 and "triagedesk run" in r.output
     r = runner.invoke(app, ["run", "--cache-dir", str(tmp_path)])
     assert r.exit_code == 2 and "triagedesk fetch" in r.output
@@ -108,12 +106,10 @@ def test_cli_audit_prints_one_items_trail(outputs: tuple[Summary, Path]) -> None
     assert kinds[:2] == ["reported", "routed"]
 
 
-def test_cli_report_renders_the_policy_the_run_used(
+def test_cli_report_renders_the_saved_console_sample(
     outputs: tuple[Summary, Path], policy: Policy, tmp_path: Path
 ) -> None:
     _, out = outputs
-    run_dir = tmp_path / "run"
-    shutil.copytree(out, run_dir)
     renamed = policy.model_copy(
         update={
             "clauses": tuple(
@@ -121,8 +117,10 @@ def test_cli_report_renders_the_policy_the_run_used(
             )
         }
     )
-    (run_dir / "policy.json").write_text(renamed.model_dump_json())
-    args = ["report", "--summary", str(out / "summary.json"), "--out-dir", str(run_dir)]
-    r = CliRunner().invoke(app, [*args, "--site", str(tmp_path / "site")])
+    payload = console_payload(pl.read_parquet(out / "items.parquet"), renamed)
+    shutil.copy(out / "summary.json", tmp_path / "summary.json")
+    (tmp_path / "console.json").write_text(json.dumps(payload))
+    args = ["report", "--summary", str(tmp_path / "summary.json"), "--site", str(tmp_path / "site")]
+    r = CliRunner().invoke(app, args)
     assert r.exit_code == 0, r.output
     assert "Custom TH-1" in (tmp_path / "site" / "console.html").read_text()

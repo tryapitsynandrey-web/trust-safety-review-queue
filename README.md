@@ -81,6 +81,7 @@ Needs [uv](https://docs.astral.sh/uv/) and Python 3.12–3.14. The first run dow
 ```bash
 uv sync --locked
 make demo          # fetch, train, simulate, compute KPIs, build site/index.html and site/console.html
+make report        # rebuild the two pages from the committed artefacts only (what GitHub Pages runs)
 make test          # unit, property and known-answer SQL tests, offline
 make test-data     # checks against the real release (needs make demo first)
 make lint          # ruff + pyright strict
@@ -94,6 +95,7 @@ uv run triagedesk audit 7063101   # one item's audit trail from the last run
 - "Truth" is the crowd label (at least half of raters). It is noisy near the threshold, which is also why simulated reviewers err more on those items.
 - SLA clocks run in wall-clock hours. Business hours and pauses are not modelled. QA double reviews are assumed to use no queue capacity.
 - Appeals are filed against 20% of removals and decided by a senior team modelled as applying the policy to the crowd label. The overturn rate (27 of 271 appeals decided within the week) is the share of appealed removals that were wrong, not an error rate over all first reviews.
+- The committed results come from one run (`artefacts/summary.json` and `console.json`), and the live pages render exactly that run. Retraining on another CPU or BLAS build shifts classifier scores slightly (for toxicity, 22 of 133,782 test comments crossed 0.5 between Apple silicon and emulated x86-64 Linux), and the simulated week amplifies that because report sampling and routing depend on the scores: a rebuild on GitHub's Linux runners gave 552 severity 3–4 items instead of 587. Conclusions held in that rebuild; exact figures did not.
 - Wait percentiles cover decided items only, and a review that starts before a reviewer's shift ends may finish after it.
 - The subgroup false-positive rates belong to this TF-IDF model with balanced class weights; another model will give other numbers. Identity groups follow the dataset's own labels, which are themselves crowd judgements.
 - The review console stores demo decisions in your browser only; they never reach a KPI.

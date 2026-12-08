@@ -1,8 +1,8 @@
 {
   "manifest": {
     "triagedesk_version": "0.1.0",
-    "created_utc": "2026-12-08T19:54:15Z",
-    "git_commit": "c0370da",
+    "created_utc": "2026-12-08T20:00:29Z",
+    "git_commit": "303e213",
     "seed": 0,
     "n_items": 4000,
     "policy_version": "v1",
@@ -1058,8 +1058,8 @@
     "reviewer_kappa": {
       "n": 354,
       "po": 0.635593220338983,
-      "pe": 0.38405311372849443,
-      "kappa": 0.40837954086127365
+      "pe": 0.3840531137284944,
+      "kappa": 0.4083795408612737
     },
     "overturn": {
       "appeals_decided": 271,

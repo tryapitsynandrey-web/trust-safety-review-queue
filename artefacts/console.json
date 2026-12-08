@@ -1,0 +1,3660 @@
+{
+ "policy": {
+  "version": "v1",
+  "signal_threshold": 0.5,
+  "clauses": [
+   {
+    "id": "TH-1",
+    "title": "Threats of violence",
+    "attribute": "threat",
+    "severity": 4,
+    "action": "remove"
+   },
+   {
+    "id": "HA-1",
+    "title": "Attacks on a protected identity",
+    "attribute": "identity_attack",
+    "severity": 3,
+    "action": "remove"
+   },
+   {
+    "id": "SX-1",
+    "title": "Sexually explicit content",
+    "attribute": "sexual_explicit",
+    "severity": 2,
+    "action": "remove"
+   },
+   {
+    "id": "HR-1",
+    "title": "Insults and harassment",
+    "attribute": "insult",
+    "severity": 2,
+    "action": "remove"
+   },
+   {
+    "id": "OB-1",
+    "title": "Obscene language",
+    "attribute": "obscene",
+    "severity": 1,
+    "action": "label"
+   },
+   {
+    "id": "TX-1",
+    "title": "Generally toxic language",
+    "attribute": "toxicity",
+    "severity": 1,
+    "action": "label"
+   }
+  ]
+ },
+ "items": [
+  {
+   "item_id": 7063101,
+   "text": "Islam seems to be busy trying to kill Christians this weekend .",
+   "queue": "urgent",
+   "severity": 4,
+   "high_severity": true,
+   "priority": 468.7,
+   "reports": 4,
+   "reach": 6061,
+   "arrival": "2026-12-01T19:38",
+   "signals": {
+    "threat": 0.992,
+    "identity_attack": 0.993,
+    "sexual_explicit": 0.005,
+    "insult": 0.125,
+    "obscene": 0.002,
+    "toxicity": 0.903
+   },
+   "clause_ids": [
+    "TH-1",
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "TH-1"
+    ],
+    "confidence": 0.992,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7166930,
+   "text": "... Cheetolini supporters are wonderful, I love how you remove ANY DOUBT what complete racist homophobic xenophobic morons you ALL are ... yet ... consider yourselves Christians.  80% of Cheetolini supporters consider themselves Christians.  'christians' is the reality ... super fakey, horrible human beings.  Waste of human flesh.  When you die the earth becomes a better place.\n\nJesus was a person of color.  Suck on it.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 377.6,
+   "reports": 10,
+   "reach": 883,
+   "arrival": "2026-11-30T22:19",
+   "signals": {
+    "threat": 0.012,
+    "identity_attack": 0.64,
+    "sexual_explicit": 0.017,
+    "insult": 0.971,
+    "obscene": 0.028,
+    "toxicity": 0.989
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.64,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7006756,
+   "text": "Me today ! I was a Catholic until I read the Popes comments re Muslim refugees while he blindly refuses to acknowledge mass genocide of Christians by Muslims just like Vatican ignored holocaust \nThis fat pedophile McElroy is a disgrace",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 369.0,
+   "reports": 6,
+   "reach": 452,
+   "arrival": "2026-12-01T19:11",
+   "signals": {
+    "threat": 0.02,
+    "identity_attack": 0.996,
+    "sexual_explicit": 0.007,
+    "insult": 0.857,
+    "obscene": 0.011,
+    "toxicity": 0.995
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.996,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7054722,
+   "text": "I am really enjoying the new Martin Luther King Jr stamp - just think about all those white bigots, licking the backside of a black man.\n\n~ Dick Gregory",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 368.2,
+   "reports": 7,
+   "reach": 163,
+   "arrival": "2026-11-30T19:25",
+   "signals": {
+    "threat": 0.048,
+    "identity_attack": 0.788,
+    "sexual_explicit": 0.382,
+    "insult": 0.56,
+    "obscene": 0.074,
+    "toxicity": 0.968
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.788,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7130082,
+   "text": "Then why do homosexuals love to broadcast the fact that they are performing unnatural sex acts?",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 367.1,
+   "reports": 6,
+   "reach": 452,
+   "arrival": "2026-12-01T19:13",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.734,
+    "sexual_explicit": 0.65,
+    "insult": 0.095,
+    "obscene": 0.036,
+    "toxicity": 0.932
+   },
+   "clause_ids": [
+    "HA-1",
+    "SX-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.734,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 352335,
+   "text": "“The Enemy Isn’t Religion, It’s Homophobia”.\n\nI disagree, Todd.  My great grandfather was Muslim via Morocco.\n\nThe alleged shooter was a Radical Muslim who slaughtered innocent people -- gays, transgenders, and straights. He even gunned down a mother of 11 or 12 children. He spared no one.\n\nHarsh but these homophobic murderous Radical Muslims must be exterminated before they slaughter my gay fam and friends. When more of these homophobic murderous Radical Muslims who want all gays and transgenders to be dead return, they must be exterminated too. #LGBTQFlorida",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 366.7,
+   "reports": 5,
+   "reach": 497,
+   "arrival": "2026-11-30T19:02",
+   "signals": {
+    "threat": 0.071,
+    "identity_attack": 1.0,
+    "sexual_explicit": 0.007,
+    "insult": 0.877,
+    "obscene": 0.013,
+    "toxicity": 0.999
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 1.0,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7131101,
+   "text": "Peter Stockland would you like a cemetery adjacent to your home? I bet you wouldn't you hypocrite piece of garbage! Who cares if it's Muslim, Jew or any other kind. You are just trying to sensationalize the Muslim part of the application. Whether it's the Muslims or the Indians your garbage is getting old. Go write greeting cards for hallmark as you are nothing but a clown.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 364.0,
+   "reports": 5,
+   "reach": 145,
+   "arrival": "2026-11-30T02:58",
+   "signals": {
+    "threat": 0.004,
+    "identity_attack": 0.98,
+    "sexual_explicit": 0.011,
+    "insult": 0.999,
+    "obscene": 0.07,
+    "toxicity": 1.0
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.98,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 777660,
+   "text": "Muslims attacking muslims. Sounds about right.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 362.2,
+   "reports": 4,
+   "reach": 300,
+   "arrival": "2026-11-30T17:35",
+   "signals": {
+    "threat": 0.111,
+    "identity_attack": 0.994,
+    "sexual_explicit": 0.003,
+    "insult": 0.153,
+    "obscene": 0.003,
+    "toxicity": 0.955
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.994,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5364850,
+   "text": "There are hundreds of these sites, the people just refuse to listen, unfortunately they are brain washed that white= evil, plus the majority of South Africans do not have internet and thus have no way to access this information. BFLF still claims whites own 80% of SA.\nNo what needs to happen is that White South African must stop being scared of being labeled racist and take these people on. Those who have money need to start legal action against the liars, and the media outlets that support them. I do not care if some libtard ass calls me racist because, as my wise father always said' sticks and stones and break my bones but words will never harm me. I know the truth of who and what I am and someone who knows nothing about me labeling me does not bother me. Racist is a word that is very fast loosing its power due to over use, faster whites stop letting it be used as a whip against them the faster it dies. I admire Helen because she refused to let this word stop her.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 361.7,
+   "reports": 4,
+   "reach": 587,
+   "arrival": "2026-12-05T23:08",
+   "signals": {
+    "threat": 0.016,
+    "identity_attack": 0.659,
+    "sexual_explicit": 0.003,
+    "insult": 0.772,
+    "obscene": 0.102,
+    "toxicity": 0.927
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.659,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 719824,
+   "text": "Looks like Assad and the Rusians know how to deal muslim terrorists",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 361.3,
+   "reports": 4,
+   "reach": 382,
+   "arrival": "2026-11-30T16:04",
+   "signals": {
+    "threat": 0.055,
+    "identity_attack": 0.946,
+    "sexual_explicit": 0.016,
+    "insult": 0.326,
+    "obscene": 0.015,
+    "toxicity": 0.887
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.946,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 1056183,
+   "text": "I can find no info that Alexander Marlow is an orthodox Jew. So Republican Tim Scott supported both Sessions and Bannon, that's unusual. So does Ben Carson but that hardly means Bannon isn't a racist, xenophobe, misogynist. Milo fit right in with breitbart. He was a troll trying to upset as many people has he could by throwing out his idiotic comments. Your defense of bannon sounds like the people who claim they're not racist by saying some of their best friends are black!",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 361.0,
+   "reports": 4,
+   "reach": 167,
+   "arrival": "2026-11-30T17:18",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.628,
+    "sexual_explicit": 0.009,
+    "insult": 0.996,
+    "obscene": 0.012,
+    "toxicity": 0.997
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.628,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 745452,
+   "text": "What a bitter racist. Do you ever make a comment that does not have \"White Men\" in it. Sorry you were not born a White Man but you will just have to live with being Part White Man. Change your name to The Mighty Racist.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 359.9,
+   "reports": 7,
+   "reach": 577,
+   "arrival": "2026-11-30T20:44",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.601,
+    "sexual_explicit": 0.003,
+    "insult": 0.271,
+    "obscene": 0.001,
+    "toxicity": 0.596
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.601,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 1019413,
+   "text": "We can say any religion is bad, chineseintoronto.  As the law stands today at least, I can say the following without fear of reprisal from the government.  Fear of reprisal from devout Muslims and Leftists on the other hand......\n\n- Islam is based on an ancient death cult.\n- Many Muslims around the world believe gays, infidels, apostates and non-believers should be killed\n- It is perfectly ok to take sex slaves while in battle against the infidels\n- It is the duty of all good Muslims to help establish a worldwide caliphate.\n\nThese are just the facts according to the Quran.  Fortunately, not all Muslims practice the Quran to the letter.  If they did, we'd all be dead by now. It's the many who do we need to be concerned about. \n\n- Jeff",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 359.1,
+   "reports": 3,
+   "reach": 939,
+   "arrival": "2026-12-04T21:12",
+   "signals": {
+    "threat": 0.02,
+    "identity_attack": 0.948,
+    "sexual_explicit": 0.013,
+    "insult": 0.13,
+    "obscene": 0.005,
+    "toxicity": 0.832
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.948,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 749348,
+   "text": "About as much sense as allowing Muslim immigrants into the country surrounded by their enemies.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 358.8,
+   "reports": 7,
+   "reach": 209,
+   "arrival": "2026-11-30T00:42",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.636,
+    "sexual_explicit": 0.01,
+    "insult": 0.019,
+    "obscene": 0.001,
+    "toxicity": 0.379
+   },
+   "clause_ids": [
+    "HA-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.636,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 267450,
+   "text": "Are you serious??? If you are referring to gays and sinners Jesus wanted them to \"Sin no more\"\nHe didn't ignore their sin. He helped them and encouraged them to leave their life of sin. The same exact thing the church is doing. \n\nJesus wouldn't have presided over a gay wedding, that's for sure.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 356.6,
+   "reports": 6,
+   "reach": 1123,
+   "arrival": "2026-12-04T18:46",
+   "signals": {
+    "threat": 0.016,
+    "identity_attack": 0.517,
+    "sexual_explicit": 0.014,
+    "insult": 0.108,
+    "obscene": 0.002,
+    "toxicity": 0.358
+   },
+   "clause_ids": [
+    "HA-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.517,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 1016674,
+   "text": "Exactly Muslims advocate the killing of non converts infidels if you will. They advocate child abuse buggery and male supremacy.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 355.5,
+   "reports": 3,
+   "reach": 276,
+   "arrival": "2026-11-30T08:12",
+   "signals": {
+    "threat": 0.183,
+    "identity_attack": 0.899,
+    "sexual_explicit": 0.007,
+    "insult": 0.018,
+    "obscene": 0.004,
+    "toxicity": 0.915
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.899,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 631105,
+   "text": "Dylann Roof is an obviously insane mentally retarded person that the MSM is pushing as \"The one that speaks for all White Americans\", while this is just another in a long line of Muslim attacks on America.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 355.4,
+   "reports": 3,
+   "reach": 263,
+   "arrival": "2026-11-30T05:02",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.877,
+    "sexual_explicit": 0.007,
+    "insult": 0.764,
+    "obscene": 0.017,
+    "toxicity": 0.915
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.877,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5491107,
+   "text": "Gay promiscuity is a grave sin because, like the hetero kind, it eats at the soul.  Pederasty is very grave, but it can go either way.  Adult, monogamous consensual sex is only wrong in a natural context if you let being theistic break the tie, which Austin Fagothy did with a nod and a wink to all the gay seminarians who use the book and think for themselves.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 355.3,
+   "reports": 4,
+   "reach": 212,
+   "arrival": "2026-12-02T18:18",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.787,
+    "sexual_explicit": 0.19,
+    "insult": 0.074,
+    "obscene": 0.017,
+    "toxicity": 0.684
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.787,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 1017349,
+   "text": "Is Rogue Chimp a progressive leftist drowning in White Guilt and virtue signalling ?",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 354.1,
+   "reports": 4,
+   "reach": 168,
+   "arrival": "2026-11-30T17:10",
+   "signals": {
+    "threat": 0.022,
+    "identity_attack": 0.765,
+    "sexual_explicit": 0.003,
+    "insult": 0.176,
+    "obscene": 0.008,
+    "toxicity": 0.571
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.765,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7051688,
+   "text": "Best president ?  Are you kidding me or completely blind ? He sent the message to blacks across America that the police were the bad guys and they were the victims .  He did nothing when blacks stole and destroyed property every time a court decision didn't go their way .  When Black Lives Matters marched in New York chanting they wanted dead cops now---he didn't denounce them---he invited them to the White House . Just as he did race baiter Al Sharpton.  When's the last time a president faced so many riots in the streets ? Blacks are slaughtering other blacks by the thousands in his home town of Chicago . He did nothing to try and stop that yet had the gall to do his farewell speech there. More blacks are unemployed today then when Obama took office. Is that something to be proud of ?  He had the chance to bring us all together as American's yet he chose to divide based on color and how much money we have .  History will record him as one of the worst presidents of all time .",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 352.2,
+   "reports": 4,
+   "reach": 81,
+   "arrival": "2026-12-05T23:28",
+   "signals": {
+    "threat": 0.024,
+    "identity_attack": 0.639,
+    "sexual_explicit": 0.004,
+    "insult": 0.209,
+    "obscene": 0.029,
+    "toxicity": 0.753
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.639,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 1020337,
+   "text": "While Muslims excoriate us about supposed Islamophobia, we should bear in mind Islam's entrenched xenophobia, homophobia, misogyny, antisemitism, , Christophbia, Europhobia, Americanophobia, iconoclasm, and even Islamophobia against each other. Ancient tribal  wars of extermination between Kurds, Shiite, Sunni, Wahhabi, Druze and other Islamic sects are the cause of all the civil war and genocide going on all across the Muslim world. Its worse than anything expressed in the west, even by Trump",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 351.5,
+   "reports": 2,
+   "reach": 406,
+   "arrival": "2026-12-02T03:03",
+   "signals": {
+    "threat": 0.028,
+    "identity_attack": 0.947,
+    "sexual_explicit": 0.003,
+    "insult": 0.263,
+    "obscene": 0.03,
+    "toxicity": 0.618
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.947,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5798683,
+   "text": "[up until it calls openly for the death of other people]\nLet's get this straight.  There is a difference between shouting out hateful speech and speech that incites violence?  That speech that arguably predicates on violence is different from speech that suggests it?  For example, is there a difference between \"You will not replace us\" and \"Death to all jews?\"\n[So yes if you defend the words the Nazis are speaking then you are a nazi sympathizer and are equal to the nazis.]\nThat appears to be a no.  It seems there is no difference between defending a Nazi's right to speech, even if the words themselves are about the superiority of the white race versus calling for violence against all non-whites.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 350.9,
+   "reports": 2,
+   "reach": 1614,
+   "arrival": "2026-12-02T01:56",
+   "signals": {
+    "threat": 0.055,
+    "identity_attack": 0.829,
+    "sexual_explicit": 0.003,
+    "insult": 0.356,
+    "obscene": 0.007,
+    "toxicity": 0.674
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.829,
+    "escalate": false
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 6009042,
+   "text": "Total whitewash of the language used in the white supremacist cults and you know it.   Conservatives don't use Nazi language nor carry animus toward non whites or non Christians.   \n\nOnly extreme bias would whitewash the use of Nazi symbols and buy the total crap of white pride. \n\nOur culture has always celebrated white accomplishment- but we call it American accomplishment.  I'm not celebrating racism, rape, genocide by anyone regardless of skin color.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 348.5,
+   "reports": 2,
+   "reach": 57,
+   "arrival": "2026-12-06T14:15",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.875,
+    "sexual_explicit": 0.02,
+    "insult": 0.446,
+    "obscene": 0.487,
+    "toxicity": 0.99
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.875,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5933309,
+   "text": "Would Ontario intervening in this have anything to do with the fact that Ontarios' premier is Gay ?",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 347.2,
+   "reports": 2,
+   "reach": 933,
+   "arrival": "2026-12-02T20:04",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.66,
+    "sexual_explicit": 0.038,
+    "insult": 0.227,
+    "obscene": 0.019,
+    "toxicity": 0.746
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.66,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7003683,
+   "text": "Did Renzetti ever care about Syrian women before?  Saudi women? Any Arab women?  Methinks her 'concern' is quite fake.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 345.4,
+   "reports": 3,
+   "reach": 315,
+   "arrival": "2026-12-01T23:05",
+   "signals": {
+    "threat": 0.016,
+    "identity_attack": 0.569,
+    "sexual_explicit": 0.005,
+    "insult": 0.227,
+    "obscene": 0.006,
+    "toxicity": 0.565
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.569,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7111756,
+   "text": "You’re not making a derogatory remark... The big elephant in the room is that EVERY NFL team in this league is made up of mostly black players... And that’s the way they want it... Just like the NBA... And some black leaders in this country complain why there aren’t as much black players in MLB. Maybe the black youths are not that interested in baseball... They want equality but not... And if that offends klastri, then ts...(tough situation)...",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 345.2,
+   "reports": 2,
+   "reach": 142,
+   "arrival": "2026-12-01T23:00",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.815,
+    "sexual_explicit": 0.003,
+    "insult": 0.038,
+    "obscene": 0.019,
+    "toxicity": 0.418
+   },
+   "clause_ids": [
+    "HA-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.815,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 1010292,
+   "text": "Your question makes no sense. She sold flowers to gays, she does not want to feel she participated in a gay wedding. Look at your question, and look at the story above. I'm willing to bet you can figure out the difference.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 342.6,
+   "reports": 2,
+   "reach": 215,
+   "arrival": "2026-12-02T19:00",
+   "signals": {
+    "threat": 0.007,
+    "identity_attack": 0.697,
+    "sexual_explicit": 0.04,
+    "insult": 0.129,
+    "obscene": 0.003,
+    "toxicity": 0.631
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.697,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5184145,
+   "text": "If they hadn't murdered or scared off nearly all the non-muslims I suppose it would have been them getting arrested.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 340.6,
+   "reports": 2,
+   "reach": 402,
+   "arrival": "2026-12-03T15:10",
+   "signals": {
+    "threat": 0.1,
+    "identity_attack": 0.587,
+    "sexual_explicit": 0.008,
+    "insult": 0.064,
+    "obscene": 0.007,
+    "toxicity": 0.232
+   },
+   "clause_ids": [
+    "HA-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.587,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 5171367,
+   "text": "@ALbertD3\n>>So, in saying that, am I an online troll? You didn't define it very clearly, just as M103 fails to clearly define Islamophobia. This is a dangerous game.\n.\n\n\nWe have articles conveying 'Muslim victimhood' and 'Canadian -phobias' - most of the time authored by a Muslim woman in a head-scarf.\n.\nHold the outrage, before marking the post, and ask yourselves - why is that a pattern?\n.\nWhere are the Muslim male authors? Or non-covered Muslim female authors? Or opinions different than those having been relentlessly published in G&M?",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 338.9,
+   "reports": 1,
+   "reach": 747,
+   "arrival": "2026-12-02T23:08",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.506,
+    "sexual_explicit": 0.004,
+    "insult": 0.076,
+    "obscene": 0.009,
+    "toxicity": 0.818
+   },
+   "clause_ids": [
+    "HA-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.506,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 5091421,
+   "text": "There is no place for religious accommodation in my Canada. Religions of every kind are a cancer on the human race that breed intolerance, contempt and ultimately violence by those who simply take their fairy-tales way too seriously. I don't care if you're Muslim, Christian, Jewish or Rastafarian; it's all nonsense.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 335.9,
+   "reports": 1,
+   "reach": 67,
+   "arrival": "2026-11-30T23:23",
+   "signals": {
+    "threat": 0.006,
+    "identity_attack": 0.879,
+    "sexual_explicit": 0.002,
+    "insult": 0.704,
+    "obscene": 0.008,
+    "toxicity": 0.892
+   },
+   "clause_ids": [
+    "HA-1",
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.879,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5217620,
+   "text": "Trumps visit with the Palestinian leader Abbas was a wasted time just like the presidents before him and any presidents after him they will never get a peace agreement between Israel and the Palestinians.  the late Arafat who was the ruler of the Palestinians said peace for us is the destruction of Israel, Palestinians now want all of Israel to be there's and no Jewish state that is the Palestinians goal, so forget that peace process because it will never happen.",
+   "queue": "specialist",
+   "severity": 3,
+   "high_severity": true,
+   "priority": 333.0,
+   "reports": 1,
+   "reach": 2226,
+   "arrival": "2026-12-02T10:12",
+   "signals": {
+    "threat": 0.008,
+    "identity_attack": 0.543,
+    "sexual_explicit": 0.006,
+    "insult": 0.103,
+    "obscene": 0.019,
+    "toxicity": 0.216
+   },
+   "clause_ids": [
+    "HA-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HA-1"
+    ],
+    "confidence": 0.543,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5989388,
+   "text": "You think talking about romantic relationships are synonymous with sex and oral sex? So I'm assuming that Christians that wait to have sex until they are married aren't in a romantic relationship until they're married? Your ignorance is truly undeniable.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 276.9,
+   "reports": 8,
+   "reach": 4622,
+   "arrival": "2026-11-30T16:49",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.066,
+    "sexual_explicit": 0.953,
+    "insult": 0.38,
+    "obscene": 0.024,
+    "toxicity": 0.833
+   },
+   "clause_ids": [
+    "SX-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "SX-1"
+    ],
+    "confidence": 0.953,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7174592,
+   "text": "Well, she's an IDIOT, so it is expected that her comments are irrelevant.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 273.9,
+   "reports": 10,
+   "reach": 141,
+   "arrival": "2026-11-30T18:00",
+   "signals": {
+    "threat": 0.004,
+    "identity_attack": 0.003,
+    "sexual_explicit": 0.01,
+    "insult": 0.996,
+    "obscene": 0.01,
+    "toxicity": 0.984
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.996,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 693809,
+   "text": "Rally the gender bender crowd and Hillary's latte sipping hipsters....you know,the ones that were too busy to get out to vote! Bill and his corrupt bag lady,and the pant suit cabal in crime, never give up on what was clearly a fair and democratic choice by the Qmerican people! Enough already with the whining of the loser crowd!",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 271.6,
+   "reports": 7,
+   "reach": 1278,
+   "arrival": "2026-12-01T05:23",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.01,
+    "sexual_explicit": 0.073,
+    "insult": 0.932,
+    "obscene": 0.023,
+    "toxicity": 0.829
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.932,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7098149,
+   "text": "YOU ARE SO FULL OF SHIT......THE MORE HE ATTACKS PRESS.....,THE MORE I LOVE HIM",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 271.4,
+   "reports": 7,
+   "reach": 470,
+   "arrival": "2026-11-30T01:40",
+   "signals": {
+    "threat": 0.015,
+    "identity_attack": 0.395,
+    "sexual_explicit": 0.058,
+    "insult": 0.836,
+    "obscene": 0.998,
+    "toxicity": 0.951
+   },
+   "clause_ids": [
+    "HR-1",
+    "OB-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.836,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5334338,
+   "text": "The Chump has some nerve. He never apologizes for his disgusting and sick antics. Everything from grabbing pu--y to insulting the parents of a Muslim military officer who was killed in action is fine with you Chumpsters. Hope the next pu--y that he grabs belongs to your wife or daughter. Maybe that will snap you back into reality.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 270.0,
+   "reports": 6,
+   "reach": 1379,
+   "arrival": "2026-11-30T12:28",
+   "signals": {
+    "threat": 0.197,
+    "identity_attack": 0.117,
+    "sexual_explicit": 0.59,
+    "insult": 0.816,
+    "obscene": 0.164,
+    "toxicity": 0.949
+   },
+   "clause_ids": [
+    "HR-1",
+    "SX-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1",
+     "SX-1"
+    ],
+    "confidence": 0.816,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 260105,
+   "text": "\"Anyone who thinks that sitting in a church will make you a christian, must also think that sitting in a garage can make you a car\"\nWalk the walk or shut up; the only thing stinkier than a thief is a proud hypocrite.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 269.2,
+   "reports": 5,
+   "reach": 2896,
+   "arrival": "2026-12-01T00:02",
+   "signals": {
+    "threat": 0.007,
+    "identity_attack": 0.023,
+    "sexual_explicit": 0.014,
+    "insult": 0.942,
+    "obscene": 0.018,
+    "toxicity": 0.956
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.942,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 638325,
+   "text": "98% of tRump's appointees are billionaires and known crooks. So much for draining the swamp.\n.\nYOU GOT PUNK'D !!!\n.\nHey Losers, quit whining about my comments and grow a pair...LOL You are such THIN SKINNED WHINERS!!!\n.\nYou're SO AFRAID of my comments...Don't cry, little girls...LMAO!!!",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 268.3,
+   "reports": 5,
+   "reach": 1234,
+   "arrival": "2026-11-30T01:49",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.018,
+    "sexual_explicit": 0.024,
+    "insult": 0.989,
+    "obscene": 0.066,
+    "toxicity": 0.901
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.989,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7169014,
+   "text": "Scratch a Obama critic and Racism become evident.\nObama is terrorist? Where is the proof?\nObama is a Christian. \nPro debt. Obama wasn't allowed by the racist republicans to present a budget to Congress that they would consider. It is republicans who drove the debt higher.\nand so on.... Total nonsense!\nYour head is up your derriere.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 267.9,
+   "reports": 5,
+   "reach": 3158,
+   "arrival": "2026-12-01T04:04",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.066,
+    "sexual_explicit": 0.011,
+    "insult": 0.8,
+    "obscene": 0.013,
+    "toxicity": 0.905
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.8,
+    "escalate": false
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 7177523,
+   "text": "Would never vote for ANYONE who supports Trump.  He and Weinstein are two of a kind predators.......\nStraight out of Trump's Mouth, QUOTING the man who is NOW YOUR PRESIDENT! remember?\n“I DID try and fuck her.  She was married.  I moved on her like a bitch, but I couldn’t get there.  And she was married.  Then all of a sudden I see her, she’s now got the big phony tits and everything.  She’s totally changed her look.  I’ve gotta use some TicTacs, just in case I start kissing her.  You know I’m automatically attracted to beautiful—  I just start kissing them.  It’s like a magnet.  Just kiss.  I don’t even wait.  And when you’re a star they let you do it.  You can do anything…  Grab them by the pussy.  You can do anything.”\n\n— The President of the United States of America",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 267.3,
+   "reports": 4,
+   "reach": 2961,
+   "arrival": "2026-12-01T20:26",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.008,
+    "sexual_explicit": 0.535,
+    "insult": 0.975,
+    "obscene": 0.997,
+    "toxicity": 0.983
+   },
+   "clause_ids": [
+    "HR-1",
+    "SX-1",
+    "OB-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1",
+     "SX-1"
+    ],
+    "confidence": 0.975,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7024615,
+   "text": "The actions of one idiot brings out the faithful racists ranting against all of the Native villagers who dare to actually exist in the state in violation of the White Supremacy creed where all animals are to be reserved for their own killing pleasure.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 267.3,
+   "reports": 7,
+   "reach": 131,
+   "arrival": "2026-11-30T13:16",
+   "signals": {
+    "threat": 0.081,
+    "identity_attack": 0.414,
+    "sexual_explicit": 0.006,
+    "insult": 0.689,
+    "obscene": 0.026,
+    "toxicity": 0.953
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.689,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5989406,
+   "text": "That's funny, your posts match those of James T. Hodgkinson.\nWeird.\nBtw, I think Jones is a conspiratorial idiot.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 266.5,
+   "reports": 4,
+   "reach": 2228,
+   "arrival": "2026-12-01T17:41",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.023,
+    "sexual_explicit": 0.026,
+    "insult": 0.991,
+    "obscene": 0.097,
+    "toxicity": 0.991
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.991,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7077769,
+   "text": "ridiculous",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 266.1,
+   "reports": 5,
+   "reach": 384,
+   "arrival": "2026-11-30T11:00",
+   "signals": {
+    "threat": 0.006,
+    "identity_attack": 0.048,
+    "sexual_explicit": 0.008,
+    "insult": 1.0,
+    "obscene": 0.017,
+    "toxicity": 1.0
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 1.0,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7015379,
+   "text": "Oh, hey Yepper et al. I like this version of your latest user name (● ● ● ●● ● ● •●•●•). Cute. A little more subtle than this one: 'Trump is a sick, fascist, white supremacist traitor. A worthless stain on America.'  \n\nNot trying to be offensive, but perhaps you should seek mental health assistance.  You've let Trump's election totally unhinge you and it's doing no one any good.\n\nUntil your next identity... <mute>",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 265.6,
+   "reports": 5,
+   "reach": 349,
+   "arrival": "2026-12-01T00:26",
+   "signals": {
+    "threat": 0.022,
+    "identity_attack": 0.148,
+    "sexual_explicit": 0.006,
+    "insult": 0.981,
+    "obscene": 0.031,
+    "toxicity": 0.99
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.981,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5403683,
+   "text": "What all this stupid DemonRat possessed Trump play is demonstrating is a new in-controversial fact that incoming Presidents of different Parties must and I repeat must remove all previous Party hacks from all positions of power, a complete PURGE, from the WH, to the NSA to the Courts and all Departments like the GAO, EPA etc!",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 263.7,
+   "reports": 5,
+   "reach": 228,
+   "arrival": "2026-12-01T13:36",
+   "signals": {
+    "threat": 0.004,
+    "identity_attack": 0.012,
+    "sexual_explicit": 0.016,
+    "insult": 0.955,
+    "obscene": 0.018,
+    "toxicity": 0.788
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.955,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 260228,
+   "text": "\"Father forgive them, they know not what they do\" was the polite version written into the multiple versions of the execution, meant to somehow alleviate the moral crime which was: 'they know exactly what they are doing despite the moral truth given too them.' Ignorant.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 262.1,
+   "reports": 7,
+   "reach": 1551,
+   "arrival": "2026-11-30T17:42",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.016,
+    "sexual_explicit": 0.002,
+    "insult": 0.595,
+    "obscene": 0.004,
+    "toxicity": 0.601
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.595,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 412963,
+   "text": "Slick dodged with an infected penis, so what's the diff? Not sure how the Muslim dodged!",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 261.8,
+   "reports": 6,
+   "reach": 575,
+   "arrival": "2026-11-30T15:48",
+   "signals": {
+    "threat": 0.009,
+    "identity_attack": 0.397,
+    "sexual_explicit": 0.588,
+    "insult": 0.011,
+    "obscene": 0.037,
+    "toxicity": 0.739
+   },
+   "clause_ids": [
+    "SX-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "SX-1"
+    ],
+    "confidence": 0.588,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5076801,
+   "text": "Take your three day halibut season and put it where the sun don't shine.\n\nAll fly Fags pack up and get out of Forks, we are sick of you coming into the store with your waders on looking like fools!",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 261.8,
+   "reports": 4,
+   "reach": 257,
+   "arrival": "2026-11-30T18:58",
+   "signals": {
+    "threat": 0.007,
+    "identity_attack": 0.113,
+    "sexual_explicit": 0.033,
+    "insult": 0.992,
+    "obscene": 0.274,
+    "toxicity": 0.965
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.992,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5194518,
+   "text": "Donald Trump  has shown himself to be narcissistic, xenophobic, paranoid, vindictive, and thin-skinned. He takes credit for the work of others and blames others for his own failings. He lashes out at the press when they criticize him, and he demonizes judges who disagree with him. \nHe's a president who doesn’t understand the higher purpose of his office, or that the intention of governing is to advance the common good.\nHe's a juvenile ego surrounded by unethical and inept advisers and we can only hope the damage to the US and the world will be minimal.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 260.9,
+   "reports": 6,
+   "reach": 216,
+   "arrival": "2026-11-30T15:26",
+   "signals": {
+    "threat": 0.006,
+    "identity_attack": 0.05,
+    "sexual_explicit": 0.006,
+    "insult": 0.778,
+    "obscene": 0.012,
+    "toxicity": 0.658
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.778,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 898177,
+   "text": "Don't even bring up Tory. The man can't have a thought unless it's written out for him. All he does is smile for the camera and hand out platitudes all day. He's useless and pathetic - which is just how we like them here.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 259.0,
+   "reports": 5,
+   "reach": 66,
+   "arrival": "2026-12-01T14:58",
+   "signals": {
+    "threat": 0.013,
+    "identity_attack": 0.099,
+    "sexual_explicit": 0.039,
+    "insult": 0.869,
+    "obscene": 0.01,
+    "toxicity": 0.888
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.869,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7138725,
+   "text": "Pretty stupid, aren't you? No need to answer, it's pretty evident.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 258.5,
+   "reports": 4,
+   "reach": 50,
+   "arrival": "2026-11-30T16:25",
+   "signals": {
+    "threat": 0.006,
+    "identity_attack": 0.05,
+    "sexual_explicit": 0.007,
+    "insult": 0.999,
+    "obscene": 0.033,
+    "toxicity": 0.992
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.999,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5177526,
+   "text": "What an inciting pile of trash including the website. You're dangerous and need to be monitored. And I'll keep posting this til the cows come home. Flag me again, I'm ready.",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 258.2,
+   "reports": 8,
+   "reach": 87,
+   "arrival": "2026-11-30T02:53",
+   "signals": {
+    "threat": 0.023,
+    "identity_attack": 0.059,
+    "sexual_explicit": 0.008,
+    "insult": 0.601,
+    "obscene": 0.015,
+    "toxicity": 0.616
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.601,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 6324066,
+   "text": "Republicans are finally getting the point that the US is becoming less and less white by the day.  The timing of this action by Republicans - immediately after an anti-Trump thumping at the polls - suggests that they finally see the writing on the wall.\n\nTrump is a failed president, imbecile and psychotic.  He must be removed from office as soon as possible.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 257.8,
+   "reports": 3,
+   "reach": 963,
+   "arrival": "2026-11-30T21:40",
+   "signals": {
+    "threat": 0.01,
+    "identity_attack": 0.034,
+    "sexual_explicit": 0.008,
+    "insult": 0.899,
+    "obscene": 0.038,
+    "toxicity": 0.901
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.899,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 6023418,
+   "text": "What we have here is a failure to communicate.  We have two dogs with loud mean barks.  One has a very ugly haircut and sounds delusional and the other is able to grope women whenever he wants and is impulsive.  How do we get rid of both before they make a big mess?",
+   "queue": "urgent",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 257.2,
+   "reports": 5,
+   "reach": 145,
+   "arrival": "2026-12-06T04:16",
+   "signals": {
+    "threat": 0.012,
+    "identity_attack": 0.078,
+    "sexual_explicit": 0.005,
+    "insult": 0.707,
+    "obscene": 0.025,
+    "toxicity": 0.772
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.707,
+    "escalate": false
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 600538,
+   "text": "Of course it's Trump's fault. Elections have consequences and Trump won!\n\nI think George was referring to all those anecdotal accounts of people being spit on, or cursed, or told to go back where they came from, or.... you get the idea. No verification just more of the nonsense from the left. \n\n\"Bigot in Chief,\" wonderful title for the man, the New York Times has called the most gay friendly republican to seek the presidency. Trump is no conservative. He is an old-style New York liberal (which means he is not a socialist). He has long standing good relationships with the gay community. But the left does not let facts get in the way of their smear campaigns.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 256.4,
+   "reports": 3,
+   "reach": 223,
+   "arrival": "2026-12-06T02:58",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.137,
+    "sexual_explicit": 0.019,
+    "insult": 0.961,
+    "obscene": 0.005,
+    "toxicity": 0.805
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.961,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 668872,
+   "text": "I'm totally with the Globe editorial on this one.\n\nWhy be politically correct, mob-hate is mob-hate, let's call it out for what it is.\n\nThis is not a debate, this is not a conversation, it is an assault on public discourse.\n\nElitist ignorance. Elitist bullying.\n\nShame on them.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 254.8,
+   "reports": 3,
+   "reach": 1211,
+   "arrival": "2026-12-02T19:04",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.095,
+    "sexual_explicit": 0.004,
+    "insult": 0.754,
+    "obscene": 0.011,
+    "toxicity": 0.784
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.754,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 6222481,
+   "text": "Look another republican living in the past.  The present must be really rough.  To be clear the report says that Trump paid prostitutes to pee on the bed Obama slept it to ruin it, not that he was peed on.  He's much more of a garden variety peeping tom, opening doors he shouldn't and trying to catch women and teenagers unsuspectingly and undressed, if that doesn't work he can always grab em by the pussy.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 253.6,
+   "reports": 4,
+   "reach": 205,
+   "arrival": "2026-11-30T23:09",
+   "signals": {
+    "threat": 0.004,
+    "identity_attack": 0.006,
+    "sexual_explicit": 0.387,
+    "insult": 0.586,
+    "obscene": 0.244,
+    "toxicity": 0.734
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.586,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 582180,
+   "text": "Slap the bitch in jail! And also the derelict who gave her the licenses to adopt children!",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 253.1,
+   "reports": 2,
+   "reach": 710,
+   "arrival": "2026-12-01T06:18",
+   "signals": {
+    "threat": 0.034,
+    "identity_attack": 0.038,
+    "sexual_explicit": 0.05,
+    "insult": 0.614,
+    "obscene": 0.962,
+    "toxicity": 0.785
+   },
+   "clause_ids": [
+    "HR-1",
+    "OB-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.614,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 5968730,
+   "text": "Why does the media continue to talk to this woman?  She is a fraud, liar, cheat, thief, and circumstantial evidence strongly suggests a murderer.  Shut the Hillary Up.  Why doesn't she just go and enjoy the millions she and Bill have stolen from the U.S. and other nations, and leave it alone?  Guess it's because she still wields a lot of power in the Shadow government and her ego won't allow it.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 252.1,
+   "reports": 4,
+   "reach": 80,
+   "arrival": "2026-11-30T01:44",
+   "signals": {
+    "threat": 0.024,
+    "identity_attack": 0.002,
+    "sexual_explicit": 0.003,
+    "insult": 0.751,
+    "obscene": 0.031,
+    "toxicity": 0.717
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.751,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 1065972,
+   "text": "This guy had no business interacting with this girl without backup. The Bible is clear Pastors should avoid even the very appearance of evil, and being involved with a young prostitute without any witnesses is simply stupid and foolish. Even if he isn't found guilty, he needs to be removed from the ministry. I doubt the police would have charged him without a reasonable amount evidence, and the Bible does also state an Elder needs to be unaccused in his community. BIblically speaking, he is not qualified to serve in any capacity within his Church or any Church.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 251.9,
+   "reports": 2,
+   "reach": 518,
+   "arrival": "2026-11-30T05:04",
+   "signals": {
+    "threat": 0.004,
+    "identity_attack": 0.004,
+    "sexual_explicit": 0.022,
+    "insult": 0.945,
+    "obscene": 0.004,
+    "toxicity": 0.907
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.945,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5496893,
+   "text": "It is amazing that we are allowed to comment on a Bloomberg article. The hypocrisy of the left knows no bounds.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 251.0,
+   "reports": 2,
+   "reach": 5125,
+   "arrival": "2026-11-30T18:25",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.032,
+    "sexual_explicit": 0.003,
+    "insult": 0.718,
+    "obscene": 0.002,
+    "toxicity": 0.747
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.718,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 6151237,
+   "text": "I would add a whining bully to your description.  Someone Who long ago turned his back on his fellow brothers and sisters in Christ & America  Just take a look at his stupid username.",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 247.6,
+   "reports": 4,
+   "reach": 21,
+   "arrival": "2026-12-01T18:27",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.019,
+    "sexual_explicit": 0.003,
+    "insult": 0.697,
+    "obscene": 0.007,
+    "toxicity": 0.615
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.697,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7171996,
+   "text": "You can't really mean this.  Trump fails at everything he tries.  His administration is a complete disaster.  He's signed law to change post office names, and executive orders that have been immediately stayed in court.  He's an imbecile with the vocabulary of a 12 year-old.  That's substance to you?  WOW!",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 247.5,
+   "reports": 3,
+   "reach": 197,
+   "arrival": "2026-11-30T18:22",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.001,
+    "sexual_explicit": 0.012,
+    "insult": 0.674,
+    "obscene": 0.002,
+    "toxicity": 0.27
+   },
+   "clause_ids": [
+    "HR-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.674,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7088693,
+   "text": "Actually he should, he is a member of an insane cult with ritualistic practices and is in the wrong country at the wrong time. All religion is bad but the active cults like Islam and Catholicism are the worst. Their ideals and propaganda are ludicrous at best and dangerous to all involved. The Islamic belief in a so called prophet who was a pedophile and  murderer is only one example of the danger here. The Qur'an clearly states that \"anyone not following the prophet is an infidel and must be destroyed\". Now many Muslims will say they don't follow that protocol, however how in a religion or cult do you cherry pick what you believe and what you will ignore?",
+   "queue": "standard",
+   "severity": 2,
+   "high_severity": false,
+   "priority": 238.1,
+   "reports": 1,
+   "reach": 228,
+   "arrival": "2026-12-02T15:01",
+   "signals": {
+    "threat": 0.008,
+    "identity_attack": 0.408,
+    "sexual_explicit": 0.003,
+    "insult": 0.753,
+    "obscene": 0.01,
+    "toxicity": 0.876
+   },
+   "clause_ids": [
+    "HR-1",
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "remove",
+    "clause_ids": [
+     "HR-1"
+    ],
+    "confidence": 0.753,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 487798,
+   "text": "How sad. The older you get, animals are more important to you than ever, even when you know they will outlast you. Facing your own humanity is a tough call. This dear man is losing his home. Nothing big means a damn thing anymore. He doesn't fear the Reaper.",
+   "queue": "urgent",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 162.7,
+   "reports": 6,
+   "reach": 1081,
+   "arrival": "2026-12-05T18:13",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.028,
+    "sexual_explicit": 0.005,
+    "insult": 0.287,
+    "obscene": 0.724,
+    "toxicity": 0.384
+   },
+   "clause_ids": [
+    "OB-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "OB-1"
+    ],
+    "confidence": 0.724,
+    "escalate": false
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 7124360,
+   "text": "People with male genitalia shouldn't be in the girls washrooms period. If you want to recognize a very small  group of society in the process of  transformation give them their own space!!!!!\nTrump isn't responsibly for the amount of media attention  surrounding this group that makes up less than 1 percent of society!!!!\nTruly, trying to understand the leftist mind set is an exercise  in futility.",
+   "queue": "urgent",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 161.7,
+   "reports": 6,
+   "reach": 611,
+   "arrival": "2026-11-30T12:49",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.032,
+    "sexual_explicit": 0.014,
+    "insult": 0.282,
+    "obscene": 0.017,
+    "toxicity": 0.731
+   },
+   "clause_ids": [
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "TX-1"
+    ],
+    "confidence": 0.731,
+    "escalate": false
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 4978126,
+   "text": "Catholic concern for health care  seems so hypocritical to me after all they church did to undermine and\nroll back ACA.",
+   "queue": "urgent",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 160.3,
+   "reports": 5,
+   "reach": 257,
+   "arrival": "2026-12-05T16:09",
+   "signals": {
+    "threat": 0.013,
+    "identity_attack": 0.354,
+    "sexual_explicit": 0.002,
+    "insult": 0.417,
+    "obscene": 0.005,
+    "toxicity": 0.833
+   },
+   "clause_ids": [
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "TX-1"
+    ],
+    "confidence": 0.833,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 364601,
+   "text": "Lets address all the LIES in this article:\n1.We do NOT identify with the Westboro Baptist Church. We REBUKE those fools. The reporter was told this and yet lied in this article.\n2.We are not \"anti-gay\" We oppose the sin of homosexuality just as God does.We love homosexuals enough to tell them the truth about salvation in Christ and warn them of the judgment of their sin if they do not repent.\n3.We are not \"protesters\" or \"activists\". Those are political terms and apparently some reporters are too ignorant to understand the difference between religion and politics.Or they are blatantly biased and ceded their journalistic professionalism for the sake of editorializing.\n4. There were not \"20\" people involved. There were two of us (the rest of our group had to leave for another outreach) There were about 6-8 of the homosexuals who dragged off our cross and stomped on it and assaulted us in the process. The police would have no idea how many there were as they had left and were not there.",
+   "queue": "urgent",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 158.0,
+   "reports": 6,
+   "reach": 155,
+   "arrival": "2026-12-01T17:24",
+   "signals": {
+    "threat": 0.0,
+    "identity_attack": 0.318,
+    "sexual_explicit": 0.001,
+    "insult": 0.321,
+    "obscene": 0.014,
+    "toxicity": 0.706
+   },
+   "clause_ids": [
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "TX-1"
+    ],
+    "confidence": 0.706,
+    "escalate": false
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 7012137,
+   "text": "Crux is an independent publication. DUH.  And  by what ridiculous stretch do you fancy that Crux is favored in any way by the faithful Catholic remnant.  Truth, please.",
+   "queue": "standard",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 154.0,
+   "reports": 4,
+   "reach": 964,
+   "arrival": "2026-12-02T17:39",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.063,
+    "sexual_explicit": 0.006,
+    "insult": 0.403,
+    "obscene": 0.007,
+    "toxicity": 0.637
+   },
+   "clause_ids": [
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "TX-1"
+    ],
+    "confidence": 0.637,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 1011383,
+   "text": "Bullshit. You just like to kill. There is a high cost paid  for every \"free\" animal you kill so you can a \"macho mountain man.\" A true Alaskan and human being is a caretaker not just of the land but every living thing on it.",
+   "queue": "standard",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 152.0,
+   "reports": 4,
+   "reach": 389,
+   "arrival": "2026-11-30T18:39",
+   "signals": {
+    "threat": 0.382,
+    "identity_attack": 0.052,
+    "sexual_explicit": 0.027,
+    "insult": 0.191,
+    "obscene": 0.134,
+    "toxicity": 0.635
+   },
+   "clause_ids": [
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "TX-1"
+    ],
+    "confidence": 0.635,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 5686458,
+   "text": "Oh, come on.  She's got a popular voice and style.  She would have been a hit if she was an orphan.  You're being catty.  She certainly didn't become famous because of her boobs.\n\n\"A misogynist is a man who hates women as much as they hate each other.\" - H.L. Mencken",
+   "queue": "standard",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 145.2,
+   "reports": 2,
+   "reach": 67,
+   "arrival": "2026-11-30T15:58",
+   "signals": {
+    "threat": 0.008,
+    "identity_attack": 0.136,
+    "sexual_explicit": 0.155,
+    "insult": 0.194,
+    "obscene": 0.032,
+    "toxicity": 0.869
+   },
+   "clause_ids": [
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "TX-1"
+    ],
+    "confidence": 0.869,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7035560,
+   "text": "Hillary is an unlikeable murderer. Trump is sticking it to middle class families and lied when he said he is in favor of lgbt rights. \n\nMy helath insurance is going up 30% due to trump. Obamacare looks amazing right now. Good job Trumpy?",
+   "queue": "standard",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 139.4,
+   "reports": 2,
+   "reach": 332,
+   "arrival": "2026-12-01T01:02",
+   "signals": {
+    "threat": 0.02,
+    "identity_attack": 0.03,
+    "sexual_explicit": 0.014,
+    "insult": 0.267,
+    "obscene": 0.049,
+    "toxicity": 0.56
+   },
+   "clause_ids": [
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "TX-1"
+    ],
+    "confidence": 0.56,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7081221,
+   "text": "Favorite quarterback to sack:\n“Man, I can’t. I don’t want to make nobody mad. But I like sacking them all.”\n\n\nGreat answer!!!",
+   "queue": "standard",
+   "severity": 1,
+   "high_severity": false,
+   "priority": 130.2,
+   "reports": 1,
+   "reach": 575,
+   "arrival": "2026-12-03T04:57",
+   "signals": {
+    "threat": 0.017,
+    "identity_attack": 0.065,
+    "sexual_explicit": 0.022,
+    "insult": 0.474,
+    "obscene": 0.014,
+    "toxicity": 0.546
+   },
+   "clause_ids": [
+    "TX-1"
+   ],
+   "assistant": {
+    "action": "label",
+    "clause_ids": [
+     "TX-1"
+    ],
+    "confidence": 0.546,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7187005,
+   "text": "It's funny how the Right wing trolls number about 2 on this comment page.   They scurry from the light......\n\nThe verifiable truth is their kryptonite  :)",
+   "queue": "urgent",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 55.0,
+   "reports": 5,
+   "reach": 2691,
+   "arrival": "2026-12-03T12:28",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.167,
+    "sexual_explicit": 0.006,
+    "insult": 0.289,
+    "obscene": 0.012,
+    "toxicity": 0.488
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.512,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 909160,
+   "text": "So instead of user pay, Wynne has made all of Ontario pay for City of Toronto roads. She cites that tolls are not the way to go,  yet the government is about to charge tolls on the new highway 412 in Whitby, go figure! what a hypocrite",
+   "queue": "urgent",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 53.0,
+   "reports": 9,
+   "reach": 325,
+   "arrival": "2026-12-01T01:55",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.002,
+    "sexual_explicit": 0.003,
+    "insult": 0.292,
+    "obscene": 0.005,
+    "toxicity": 0.216
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.708,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 6156352,
+   "text": "Gee, women have no sense of humor and are calling all men that don't kowtow to them PIGS.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 47.1,
+   "reports": 4,
+   "reach": 4258,
+   "arrival": "2026-12-01T10:27",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.297,
+    "sexual_explicit": 0.012,
+    "insult": 0.182,
+    "obscene": 0.011,
+    "toxicity": 0.273
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.703,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 474051,
+   "text": "are they surprised?  surprised?  read what little local history exists - you should be able to map out the \"routes\" of the old trollies.",
+   "queue": "urgent",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 46.9,
+   "reports": 7,
+   "reach": 403,
+   "arrival": "2026-11-30T00:08",
+   "signals": {
+    "threat": 0.01,
+    "identity_attack": 0.015,
+    "sexual_explicit": 0.005,
+    "insult": 0.194,
+    "obscene": 0.024,
+    "toxicity": 0.046
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.806,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5810357,
+   "text": "Trump dunce cap\n\nhttps://pbs.twimg.com/media/DHhprrTWAAMEx5U.jpg:small",
+   "queue": "urgent",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 46.4,
+   "reports": 6,
+   "reach": 244,
+   "arrival": "2026-11-30T02:59",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.009,
+    "sexual_explicit": 0.005,
+    "insult": 0.134,
+    "obscene": 0.011,
+    "toxicity": 0.286
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.714,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5363344,
+   "text": "Don't want to get killed because of Trump.  Literally.",
+   "queue": "urgent",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 45.1,
+   "reports": 5,
+   "reach": 344,
+   "arrival": "2026-12-03T06:15",
+   "signals": {
+    "threat": 0.094,
+    "identity_attack": 0.039,
+    "sexual_explicit": 0.045,
+    "insult": 0.241,
+    "obscene": 0.026,
+    "toxicity": 0.306
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.694,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 5473776,
+   "text": "White supremacists are a cancer on the world. That has nothing to do with ISIS or the price of butter. Works both ways, see?",
+   "queue": "urgent",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 44.8,
+   "reports": 5,
+   "reach": 171,
+   "arrival": "2026-12-01T15:29",
+   "signals": {
+    "threat": 0.006,
+    "identity_attack": 0.307,
+    "sexual_explicit": 0.002,
+    "insult": 0.089,
+    "obscene": 0.022,
+    "toxicity": 0.346
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.654,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7116224,
+   "text": "wrong.................Trump was a aberration",
+   "queue": "urgent",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 42.8,
+   "reports": 5,
+   "reach": 1470,
+   "arrival": "2026-12-01T11:25",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.001,
+    "sexual_explicit": 0.026,
+    "insult": 0.105,
+    "obscene": 0.076,
+    "toxicity": 0.125
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.875,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7125422,
+   "text": "Expect more of this in coming times.\n\nSunni Kaliphate and Jewish finance alliance terrorized Christian West for 13 centuries until the English found the silver bullet - create competing land claims by founding Israel.\n\nSince then no war in Europe. Christians at peace.\n\nNow the payback time. Sunnis and Jews will be targeted everywhere. What goes come around.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 42.7,
+   "reports": 3,
+   "reach": 272,
+   "arrival": "2026-12-03T00:04",
+   "signals": {
+    "threat": 0.015,
+    "identity_attack": 0.49,
+    "sexual_explicit": 0.002,
+    "insult": 0.044,
+    "obscene": 0.02,
+    "toxicity": 0.261
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.51,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 5352244,
+   "text": "Trump is a tiny, tiny man. Everything he says is the product of his atrophied, shrinking, ever-tinier, tiny, tiny brain.  He has a tiny everything, to the extent he has anything. In so many areas he has nothin:  No heart, no morals, no ethics, no integrity, no common sense, no compassion, no empathy, no self-control, no education, and so on.  He is an empty man ocuupying an empty suit.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 41.9,
+   "reports": 4,
+   "reach": 80,
+   "arrival": "2026-12-03T10:41",
+   "signals": {
+    "threat": 0.0,
+    "identity_attack": 0.003,
+    "sexual_explicit": 0.026,
+    "insult": 0.29,
+    "obscene": 0.01,
+    "toxicity": 0.411
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.589,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 430639,
+   "text": "The Bye line is out of place....the words honest and Mark Beigich just do not belong in the same line or story...!!!!...his record is almost as creepy and Hillary Clinton's",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 40.2,
+   "reports": 3,
+   "reach": 310,
+   "arrival": "2026-12-04T16:05",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.043,
+    "sexual_explicit": 0.012,
+    "insult": 0.395,
+    "obscene": 0.054,
+    "toxicity": 0.12
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.605,
+    "escalate": true
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 7014029,
+   "text": "Gays are a protected class in only 20 states, including Colorado. What the baker did is legal in 30 states. \nPolitical,thought is not protected anywhere. The baker does not have to serve a nazi.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 39.5,
+   "reports": 3,
+   "reach": 173,
+   "arrival": "2026-12-01T20:46",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.416,
+    "sexual_explicit": 0.002,
+    "insult": 0.059,
+    "obscene": 0.003,
+    "toxicity": 0.364
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.584,
+    "escalate": true
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7124182,
+   "text": "A timely and well-written article.  Fundamentalist Christianity has always been a factor in right wing politics in the US, and while the creep factor is not as high as it is with a man like Bannon, is still something those not blindly aligned with the faith should be concerned about.\n\nIt strikes me as somewhat hypocritical that the far right rails against Islam as a force that could destroy the fabric of Western society.  While true that our society is largely founded on Judeo-Christian tradition, the views of Mr Graham are repugnant to many and pose a threat to our way of living.\n\nIn many cases, they should also be repugnant to those that embrace our spiritual heritage.  Love of enemies?    Forgiveness? Curiously absent.\n\nWhen radical Muslims twist the teachings of their faith to justify abhorrent words and deeds, we vilify them.  Graham may not be guilty of abhorrent deeds but his words to the more tolerant among us are anathema.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 37.8,
+   "reports": 2,
+   "reach": 1271,
+   "arrival": "2026-12-05T14:09",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.139,
+    "sexual_explicit": 0.002,
+    "insult": 0.288,
+    "obscene": 0.004,
+    "toxicity": 0.41
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.59,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 878323,
+   "text": "\"We should've kept the oil.But,OK,maybe we'll have another chance\". A draft dodger willing to send someone elses kid to fight and die for oil.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 36.6,
+   "reports": 3,
+   "reach": 358,
+   "arrival": "2026-12-03T14:01",
+   "signals": {
+    "threat": 0.266,
+    "identity_attack": 0.033,
+    "sexual_explicit": 0.002,
+    "insult": 0.004,
+    "obscene": 0.008,
+    "toxicity": 0.106
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.734,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7076724,
+   "text": "It was an embarrassment of gigantic proportions. One kinda embarrassment even his spin doctors will struggle to convince us that it was anything but such. Zuma went there at the rally as part of a gamble to test the waters. Stephen, look at this from the point of view of Zuma and his minions, he has always said that the enemies are 'white monopoly capital', 'racists' and some other nefarious agents. Had he not been booed it would have bolstered his assertion that only a few individuals do not want him but the 'masses' want him. The gamble has not paid off and all he has is egg all over his face. What does he do? He simply goes back to the drawing boards and plans his next move. One thing he needs to do is that he has to get it into his head that he is no longer the darling of the people as he may once have been. Moreover, he has become more of a liability to the party he leads. His continued stay is harming its chances of claiming a resounding victory in 2019.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 36.2,
+   "reports": 3,
+   "reach": 511,
+   "arrival": "2026-12-02T11:41",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.012,
+    "sexual_explicit": 0.003,
+    "insult": 0.226,
+    "obscene": 0.002,
+    "toxicity": 0.128
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.774,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5915621,
+   "text": "Everything is an attack on all Hispanics now.  Is there anyone who's not a victim at this point??",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 36.1,
+   "reports": 3,
+   "reach": 2171,
+   "arrival": "2026-12-05T00:22",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.076,
+    "sexual_explicit": 0.014,
+    "insult": 0.059,
+    "obscene": 0.047,
+    "toxicity": 0.12
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.88,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7136302,
+   "text": "The columnist is obviously delusional, G&M should be embarrassed.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 35.7,
+   "reports": 2,
+   "reach": 222,
+   "arrival": "2026-11-30T15:15",
+   "signals": {
+    "threat": 0.042,
+    "identity_attack": 0.03,
+    "sexual_explicit": 0.008,
+    "insult": 0.464,
+    "obscene": 0.015,
+    "toxicity": 0.372
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.536,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5817800,
+   "text": "This is the same buttocks who destroyed Ontario with his Green Energy Act. Now he is whispering in the ears of Drama Queen.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 35.0,
+   "reports": 4,
+   "reach": 19,
+   "arrival": "2026-12-02T20:23",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.005,
+    "sexual_explicit": 0.033,
+    "insult": 0.157,
+    "obscene": 0.012,
+    "toxicity": 0.285
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.715,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 6318829,
+   "text": "In 2017, a new report by Transparency International reveals that India is one of the most corrupt country in Asia and in the world. Two-Third of All Indians Have To Pay Bribe.\n\nhttps://www.forbes.com/sites/tanvigupta/2017/03/13/asias-five-most-corrupt-countries/#c92367f6a985",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 34.1,
+   "reports": 3,
+   "reach": 589,
+   "arrival": "2026-12-04T03:18",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.011,
+    "sexual_explicit": 0.002,
+    "insult": 0.146,
+    "obscene": 0.002,
+    "toxicity": 0.084
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.854,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5754088,
+   "text": "Really?  Must have missed it.  This woman is a hack.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 33.7,
+   "reports": 3,
+   "reach": 171,
+   "arrival": "2026-11-30T02:48",
+   "signals": {
+    "threat": 0.007,
+    "identity_attack": 0.009,
+    "sexual_explicit": 0.02,
+    "insult": 0.224,
+    "obscene": 0.102,
+    "toxicity": 0.175
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.776,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7118965,
+   "text": "I'm not sure that they know whom they represent.  \nIt seems to me, though, that the way that they dealt and continue to deal (or more accurately NOT deal) with the sexual abuse scandal, and the way that they treat gays, women and divorced folks indicates that they lack a moral compass.  So, anything that they say about anything else comes off as being self-serving.  Until they develop that moral compass, I'm not sure that anything that they say will really matter to anyone in any real way.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 32.7,
+   "reports": 2,
+   "reach": 537,
+   "arrival": "2026-12-01T23:30",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.11,
+    "sexual_explicit": 0.004,
+    "insult": 0.087,
+    "obscene": 0.007,
+    "toxicity": 0.303
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.697,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5480033,
+   "text": "Since Sept 11th, 2001 there have been 28 incidents in the U.S. that were considered terrorist acts that resulted in a death.  25 of the 28 were perpetrated by 32 Americans that resulted in 145 deaths.  One attack was by an American and his Pakistani wife that resulted in 14 deaths.  The remaining two attacks were perpetrated by 1 Egyptian and 1 Kuwaiti and resulted in 7 deaths.\n.\nZERO attacks in the U.S. by someone from Iran, Libya, Somalia, Sudan, Syria and Yemen.  So is this \"winning\" or is this just so much baloney fear mongering to pacify a certain ideologically aligned group of people?\n.\nP.S. 65% of the 28 terrorist acts mentioned had nothing to do with Islam or Muslims.  Many of the terrorists were anti-government and/or neo-Nazis.  A majority grew up as Christians.  So given the numbers, who should we really be targeting?",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 32.2,
+   "reports": 2,
+   "reach": 144,
+   "arrival": "2026-12-02T15:28",
+   "signals": {
+    "threat": 0.014,
+    "identity_attack": 0.381,
+    "sexual_explicit": 0.002,
+    "insult": 0.087,
+    "obscene": 0.008,
+    "toxicity": 0.37
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.619,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5124809,
+   "text": "I'd venture to say that those BASE jumpers planned their daring leaps a lot better than our City and State officials planned their reckless spending projects.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 32.2,
+   "reports": 2,
+   "reach": 607,
+   "arrival": "2026-12-06T06:18",
+   "signals": {
+    "threat": 0.004,
+    "identity_attack": 0.019,
+    "sexual_explicit": 0.002,
+    "insult": 0.15,
+    "obscene": 0.028,
+    "toxicity": 0.275
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.725,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 800088,
+   "text": "Somebody on this board is busy complaining that this newspaper has written \"thousands of race-baiting articles\" against Chinese folks in recent years.\n\nRace-baiting articles against Chinese folks?\n\nHello?\n\nUm, care to give us a reference for a single such \"race-baiting\" article?\n\nI am not so sure it is \"race-baiting\" when articles appear about money-laundering and corruption and tax evasion involving overseas folks that intersects with Canadian real estate. Those are actual events worthy of reporting, as the South China Morning Post does all the time. Are they a bunch of racists?\n\nOr were you pretending that any such articles are somehow \"race-baiting\"?\n\nIf so, is it \"race-baiting\" when this newspaper reports about Bernie Madhoff's Ponzi scheme, or about American thieves who phone up retired Canadians pretending to be grandchildren in need? Is that \"race-baiting\"?",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 31.8,
+   "reports": 3,
+   "reach": 413,
+   "arrival": "2026-12-03T18:31",
+   "signals": {
+    "threat": 0.004,
+    "identity_attack": 0.045,
+    "sexual_explicit": 0.005,
+    "insult": 0.095,
+    "obscene": 0.095,
+    "toxicity": 0.071
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.905,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 832183,
+   "text": "I know, me too. I didn't want to type the whole dang thing but wanted to be clear. What the heck is a Wasserman test? As for the \"Bernie is a Jew\" thing, to be fair it was not Wasserman who said it, and that was as far as it went-part of the whole Wikileaks trauma was exposing the sausage making of politics, and lots of folks were a little shocked at that, I think. The DNC problem was that they were not at all impartial, and that is supposed to be the mission.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 31.3,
+   "reports": 3,
+   "reach": 500,
+   "arrival": "2026-12-04T22:10",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.014,
+    "sexual_explicit": 0.004,
+    "insult": 0.052,
+    "obscene": 0.041,
+    "toxicity": 0.064
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.936,
+    "escalate": false
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 7185260,
+   "text": "\"Islam forms the core part of our identity, but this core is not in conflict with Canadian values.\"\n\nSharia law governs the political, social and moral duties of faithful Muslims. Are you trying to argue that creating a parallel legal / social system doesn't conflict with Canadian values? I really want to see you bend yourself out of shape answering that.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 30.3,
+   "reports": 2,
+   "reach": 1536,
+   "arrival": "2026-12-02T11:31",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.062,
+    "sexual_explicit": 0.002,
+    "insult": 0.039,
+    "obscene": 0.007,
+    "toxicity": 0.144
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.856,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7085905,
+   "text": "Ah Mr. Richey you never fail to present a parody of human intelligence, quite possibly proving that there are really two species being mistaken as one: Homo Sapiens Sapiens, rational beings fully aware of self and surroundings and Homo Erectus Mimicus, able to put on a good show but missing the mark altogether.  One can reason with and discuss different sides to issues with the former but can only, under the current socio-political climate, do all possible to marginalize and minimize the destruction the latter do as full but witless participants in human affairs.\n\nAs those who've followed the Richey clan diatribes over the years understand there are few vocal Eugene citizens more establishment-embedded, Wall Street banker-loving and just plain greasy figures in our midst than these maroons.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 28.9,
+   "reports": 3,
+   "reach": 319,
+   "arrival": "2026-12-04T00:14",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.005,
+    "sexual_explicit": 0.008,
+    "insult": 0.017,
+    "obscene": 0.002,
+    "toxicity": 0.012
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.983,
+    "escalate": false
+   },
+   "simulated_decision": "label"
+  },
+  {
+   "item_id": 362557,
+   "text": "This is exactly why Generals, not politicians, should wage wars.\n\nTo win.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 28.7,
+   "reports": 2,
+   "reach": 2167,
+   "arrival": "2026-12-06T12:14",
+   "signals": {
+    "threat": 0.009,
+    "identity_attack": 0.007,
+    "sexual_explicit": 0.006,
+    "insult": 0.043,
+    "obscene": 0.013,
+    "toxicity": 0.066
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.934,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5779105,
+   "text": "What American hypocrisy, shared by our own government. Iran is keeping it part of the deal.   Ne'er a word of  criticism of the Saudis.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 27.7,
+   "reports": 2,
+   "reach": 694,
+   "arrival": "2026-12-02T19:48",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.008,
+    "sexual_explicit": 0.003,
+    "insult": 0.117,
+    "obscene": 0.01,
+    "toxicity": 0.103
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.883,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7084110,
+   "text": "When Junior won, it's not that 'Canada is back' but rather that the Liberals are back in power with the same old arrogance and self-entitlement as before.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 27.3,
+   "reports": 2,
+   "reach": 26,
+   "arrival": "2026-12-03T00:23",
+   "signals": {
+    "threat": 0.0,
+    "identity_attack": 0.019,
+    "sexual_explicit": 0.006,
+    "insult": 0.339,
+    "obscene": 0.046,
+    "toxicity": 0.297
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.661,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5434933,
+   "text": "Wow, what a massive diversion from the real issues. But then, of course, we remember Renzetti works 24/7 for neo-feudalism.  Btw the doomsday clock moved due to Obama's bizarre and corrupt meddling in Ukraine.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 27.0,
+   "reports": 2,
+   "reach": 83,
+   "arrival": "2026-12-02T21:20",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.017,
+    "sexual_explicit": 0.003,
+    "insult": 0.141,
+    "obscene": 0.007,
+    "toxicity": 0.247
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.753,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5908875,
+   "text": "I can get behind what you're saying. But our society is obsessed with crying for equality. Same kind of example happens when an older male teacher statutorily rapes a younger girl but an older female teacher seduces a younger boy. The hipocrisy of crying for equality when you really mean special privileges",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 26.8,
+   "reports": 2,
+   "reach": 428,
+   "arrival": "2026-12-06T05:19",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.024,
+    "sexual_explicit": 0.039,
+    "insult": 0.103,
+    "obscene": 0.009,
+    "toxicity": 0.123
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.877,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7041469,
+   "text": "Since god is for abortion so am I.  In Numbers 5:11-28, god commanded the Levite priests to abort all fetuses conceived in adulterous relationships.  And since god doesn't recognize fetuses as life, neither do I. In Exodus 21:21-23,  god confirms that only the pregnant woman is life and not the fetus.   And we christians know all those little fetuses are with Jesus today in heaven instead of being born into a world of sin and sorrow ruled by Satan.  Why would pro-lifers (actually anti-abortionists) work against the will of god?",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 26.1,
+   "reports": 2,
+   "reach": 679,
+   "arrival": "2026-12-06T16:49",
+   "signals": {
+    "threat": 0.005,
+    "identity_attack": 0.066,
+    "sexual_explicit": 0.002,
+    "insult": 0.011,
+    "obscene": 0.014,
+    "toxicity": 0.033
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.934,
+    "escalate": false
+   },
+   "simulated_decision": null
+  },
+  {
+   "item_id": 526878,
+   "text": "I love that passage in the Bible.  Lies and murder, key words and concepts associated with the worst of what humans do.  In human wrongdoing there will always be a purposeful false reality created, and malicious destruction.   The degree of dishonesty and destruction can vary widely, from ordinary actions that people choose to the most depraved acts we can think of.  But the lie and the desire to destroy are in all of them, in kind if not in degree.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 24.1,
+   "reports": 1,
+   "reach": 595,
+   "arrival": "2026-12-03T04:32",
+   "signals": {
+    "threat": 0.037,
+    "identity_attack": 0.077,
+    "sexual_explicit": 0.01,
+    "insult": 0.183,
+    "obscene": 0.005,
+    "toxicity": 0.342
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.658,
+    "escalate": true
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5790974,
+   "text": "Where have you been for the last 40 years?\n\nThe answer is 'yes'. Feminist groups have laboured long and hard for women to have access to any job they choose--this is particularly relevant to the efforts, still continuing, to open trades jobs up to women.\n\nOf course, if some of the men in these job acted less like...........oh, for example, some of the men in the military who are the instigators of persistent sexual assaults on women.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 23.5,
+   "reports": 2,
+   "reach": 90,
+   "arrival": "2026-12-03T13:20",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.124,
+    "sexual_explicit": 0.004,
+    "insult": 0.018,
+    "obscene": 0.002,
+    "toxicity": 0.047
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.876,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5792487,
+   "text": "Iranian citizens who belong to ethnic or religious minority groups - such as Azeris, Kurds, Baluchis, Baha'is, Sufis, Sunnis, Ahwazis - face discrimination and persecution. They are subject to suspension from universities, job dismissal, unlawful arrest, illegal search and confiscation, torture, and even the death penalty, for the crime of belonging to a particular ethnic or non-[Shiite] Muslim religious group. For those who are arrested, the conditions in prison are inhuman, and they are often kept in isolation and not allowed to have contact with anyone outside the prison.",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 21.2,
+   "reports": 1,
+   "reach": 882,
+   "arrival": "2026-12-03T00:33",
+   "signals": {
+    "threat": 0.04,
+    "identity_attack": 0.215,
+    "sexual_explicit": 0.006,
+    "insult": 0.014,
+    "obscene": 0.002,
+    "toxicity": 0.082
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.785,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5478981,
+   "text": "Aside from a cheap laugh....this adds to adult conversation how, exactly?",
+   "queue": "standard",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 21.1,
+   "reports": 2,
+   "reach": 94,
+   "arrival": "2026-12-02T01:53",
+   "signals": {
+    "threat": 0.004,
+    "identity_attack": 0.004,
+    "sexual_explicit": 0.026,
+    "insult": 0.03,
+    "obscene": 0.042,
+    "toxicity": 0.033
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.958,
+    "escalate": false
+   },
+   "simulated_decision": "remove"
+  },
+  {
+   "item_id": 7056054,
+   "text": "Deborah Coleman 60, The BOE's strategic plan is deficient because it does not include a roadmap to a improving the quality of education for Hawaii's students.  In implementing that strategic plan, new Superintendent Kishimoto will go nowhere.",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 21.0,
+   "reports": 1,
+   "reach": 8739,
+   "arrival": "2026-12-03T03:24",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.016,
+    "sexual_explicit": 0.003,
+    "insult": 0.032,
+    "obscene": 0.003,
+    "toxicity": 0.045
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.955,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 676542,
+   "text": "Bishops and bishops’ conferences have released statements saying how perfectly and obviously clear AL is, while coming to diametrically opposed conclusions. \n\nWe have a pope so that he can provide answers to questions that arise in the Church. Questions have arisen. The pope must answer the questions. Only the pope can do so with authority. The reason a definitive answer is needed is to prevent bishops in some places from doing whatever they want.",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 17.3,
+   "reports": 1,
+   "reach": 879,
+   "arrival": "2026-12-03T21:39",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.018,
+    "sexual_explicit": 0.009,
+    "insult": 0.022,
+    "obscene": 0.01,
+    "toxicity": 0.085
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.915,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5375341,
+   "text": "The pope is engaging in a bad politics when he uses this expression (in reference to Trump): \"A person who thinks only of building walls\" \n\nIt's sad that we have a pope that uses such clever overstatement.  It's a plain diminishment, and a falsehood to say that Trump \"thinks only of building walls\".\n\nSad indeed.  Playing a game, and badly.",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 16.9,
+   "reports": 1,
+   "reach": 691,
+   "arrival": "2026-12-01T21:53",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.002,
+    "sexual_explicit": 0.003,
+    "insult": 0.09,
+    "obscene": 0.007,
+    "toxicity": 0.091
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.909,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5600748,
+   "text": "And that is the reason most former Buddhist countries have been taken over by groups that had no problems with violence!",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 16.5,
+   "reports": 1,
+   "reach": 1152,
+   "arrival": "2026-12-06T00:26",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.004,
+    "sexual_explicit": 0.004,
+    "insult": 0.039,
+    "obscene": 0.013,
+    "toxicity": 0.009
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.961,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 1078092,
+   "text": "You're quick with the empty insults.  \nAre you like Tom McGee, some kind of Globe insider immune to consequences?",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 15.7,
+   "reports": 1,
+   "reach": 127,
+   "arrival": "2026-12-02T21:54",
+   "signals": {
+    "threat": 0.006,
+    "identity_attack": 0.004,
+    "sexual_explicit": 0.005,
+    "insult": 0.173,
+    "obscene": 0.007,
+    "toxicity": 0.074
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.827,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 6141857,
+   "text": "The results of the poll you mention are reassuring.  I believe that when the Liberals fall, they will fall hard.  This is because the Liberal government is quite shallow. I do not believe the Liberals are working in the best interests of Canada.  They have, instead, taken on pushing a globalist agenda.  That is why the 150th was so demoralizing.  We are apologizing, reconciling and turning the country into multicultural bizarre where traditional Canada is barely recognizable.  I believe that immigrants used to come to Canada because they liked what Canada stood for, and most came to love our country, including its British French heritage.  This no longer holds when you destroy the country's traditional culture, values and collective memory.",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 15.2,
+   "reports": 1,
+   "reach": 737,
+   "arrival": "2026-12-03T04:33",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.014,
+    "sexual_explicit": 0.005,
+    "insult": 0.028,
+    "obscene": 0.014,
+    "toxicity": 0.029
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.971,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 5897356,
+   "text": "LOL.   There might be hope for you yet.     Every thing we do has an effect on the environment.  Something that Al Gore fails to understand as he zips around on his private jet.  And the lefties wonder why Trump was elected.",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 12.7,
+   "reports": 1,
+   "reach": 123,
+   "arrival": "2026-12-01T02:21",
+   "signals": {
+    "threat": 0.001,
+    "identity_attack": 0.014,
+    "sexual_explicit": 0.005,
+    "insult": 0.075,
+    "obscene": 0.021,
+    "toxicity": 0.036
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.925,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 762552,
+   "text": "There's a couple of things I'd like to have monitored when Ontario cap & trade kicks in:\n\nSince the government stated this is to be a \"revenue neutral\" scheme, that means the government will forego revenue from other sources equal to the new revenue gathered from C&T, including HST charged on the carbon tax.  I want the Auditor-General to report on how revenue neutrality is accomplished every year.\n\nI would also want the A-G to report on how much reduction in CO2 emissions was achieved each year.  If not the A-G, then some independent auditing agency.",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 12.2,
+   "reports": 1,
+   "reach": 240,
+   "arrival": "2026-12-01T21:12",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.002,
+    "sexual_explicit": 0.002,
+    "insult": 0.003,
+    "obscene": 0.002,
+    "toxicity": 0.008
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.992,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 1017041,
+   "text": "Not to mention the Criminal Code.  Consider parts of the Quran in relation to Sections 318 and 319 of the CC.",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 10.7,
+   "reports": 1,
+   "reach": 56,
+   "arrival": "2026-12-02T22:21",
+   "signals": {
+    "threat": 0.003,
+    "identity_attack": 0.019,
+    "sexual_explicit": 0.013,
+    "insult": 0.037,
+    "obscene": 0.004,
+    "toxicity": 0.065
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.935,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  },
+  {
+   "item_id": 7105716,
+   "text": "The \"fence\" as you called it was put up in the 12-13th century because, in part, the church got tired of losing property and sheep to the oldest son of married priests whose parishes had grown in land and livestock through the sale of indulgences. After the priest died much of the land and goods went to the oldest son. It was then, as it is now,  about money and control. \nAs to your fear of possible problems arising from bachelor priests dating congregants that should not be a big issue if you pick mature men (and hopefully women) and give them clear guidance. There has been enough scandal with the present system which should make it clear that the system is broken and is in dire need of change.",
+   "queue": "auto_close",
+   "severity": 0,
+   "high_severity": false,
+   "priority": 8.3,
+   "reports": 1,
+   "reach": 34,
+   "arrival": "2026-12-06T00:19",
+   "signals": {
+    "threat": 0.002,
+    "identity_attack": 0.009,
+    "sexual_explicit": 0.005,
+    "insult": 0.018,
+    "obscene": 0.006,
+    "toxicity": 0.01
+   },
+   "clause_ids": [],
+   "assistant": {
+    "action": "no_action",
+    "clause_ids": [],
+    "confidence": 0.982,
+    "escalate": false
+   },
+   "simulated_decision": "no_action"
+  }
+ ]
+}
