@@ -1,0 +1,59 @@
+# Community policy, version 1. Severity runs 1 (low) to 4 (highest).
+# Each clause is matched to one classifier signal; a signal at or above
+# `signal_threshold` means the clause may apply and the item needs a decision.
+version: "v1"
+effective: "2026-12-01"
+signal_threshold: 0.5
+
+clauses:
+  - id: TH-1
+    title: Threats of violence
+    attribute: threat
+    severity: 4
+    action: remove
+  - id: HA-1
+    title: Attacks on a protected identity
+    attribute: identity_attack
+    severity: 3
+    action: remove
+  - id: SX-1
+    title: Sexually explicit content
+    attribute: sexual_explicit
+    severity: 2
+    action: remove
+  - id: HR-1
+    title: Insults and harassment
+    attribute: insult
+    severity: 2
+    action: remove
+  - id: OB-1
+    title: Obscene language
+    attribute: obscene
+    severity: 1
+    action: label
+  - id: TX-1
+    title: Generally toxic language
+    attribute: toxicity
+    severity: 1
+    action: label
+
+# Evaluated top to bottom; the first rule whose conditions all hold picks the route.
+# Unset bounds do not constrain. Items that match no rule go to `standard`.
+rules:
+  - name: threat goes straight to the urgent queue
+    route: urgent
+    when: {min_severity: 4}
+  - name: identity attacks go to trained specialists
+    route: specialist
+    when: {min_severity: 3}
+  - name: widely reported items are urgent
+    route: urgent
+    when: {min_reports: 5}
+  - name: low-signal single reports close without review
+    route: auto_close
+    when: {max_severity: 0, max_signal: 0.2, max_reports: 1}
+
+sla_hours:
+  urgent: 4
+  specialist: 12
+  standard: 24
