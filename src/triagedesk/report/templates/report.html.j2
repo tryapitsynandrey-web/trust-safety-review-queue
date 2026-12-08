@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriageDesk — moderation queue operations report</title>
+<meta name="description" content="One simulated week of a content-moderation review queue over real Civil Comments items: SLA, backlog, appeals, reviewer agreement and classifier false positives by identity group.">
+<style>{% include "report.css" %}</style>
+</head>
+<body>
+<main>
+{% set pr = h.priority %}{% set ff = h.fifo %}
+<header>
+  <p class="eyebrow">TriageDesk · Trust &amp; Safety operations report</p>
+  <h1>A moderation review queue, one simulated week</h1>
+  <p class="lede">{{ "{:,}".format(s.manifest.n_items) }} reported comments go through policy-based triage into queues, where a simulated reviewer rota decides them; a sample gets a QA second review and some removals are appealed. The comments, their crowd labels and identity mentions are real (Civil Comments). The classifier signals come from a model trained in this repo. Report times, reviewers, mistakes and appeals are <strong>synthetic and seeded</strong>.</p>
+  <p class="links"><a class="button primary" href="console.html">Open the review console</a> <a class="button" href="https://github.com/tryapitsynandrey-web/trust-safety-review-queue/blob/main/docs/kpi-definitions.md">KPI definitions</a></p>
+</header>
+
+<section class="kpis" aria-label="Key figures">
+  <article class="tile">
+    <h2>SLA met, human queues</h2>
+    <p class="value">{{ h.sla_overall | pct }}</p>
+    <p class="note">{{ "{:,}".format(h.sla_met) }} of {{ "{:,}".format(h.sla_eligible) }} eligible items. Targets: urgent {{ s.week.sla | selectattr("queue", "equalto", "urgent") | map(attribute="target_h") | first | int }} h, specialist {{ s.week.sla | selectattr("queue", "equalto", "specialist") | map(attribute="target_h") | first | int }} h, standard {{ s.week.sla | selectattr("queue", "equalto", "standard") | map(attribute="target_h") | first | int }} h</p>
+  </article>
+  <article class="tile">
+    <h2>Peak hourly backlog</h2>
+    <p class="value">{{ h.peak_total }}</p>
+    <p class="note">{% if h.peak %}open items at {{ h.peak.at.strftime("%a %H:%M") }}; {{ h.peak.h4_to_24 + h.peak.over_24h }} aged 4 h or more{% endif %}</p>
+  </article>
+  <article class="tile">
+    <h2>Removals overturned on appeal</h2>
+    <p class="value">{{ s.week.overturn.rate | pct }}</p>
+    <p class="note">{{ s.week.overturn.overturned }} of {{ s.week.overturn.appeals_decided }} appealed removals decided this week · 95% CI {{ s.week.overturn.lo | pct }}–{{ s.week.overturn.hi | pct }}</p>
+  </article>
+  <article class="tile">
+    <h2>Reviewer agreement (QA κ)</h2>
+    <p class="value">{{ s.week.reviewer_kappa.kappa | num }}</p>
+    <p class="note">{{ s.week.reviewer_kappa.n }} double-reviewed items · raw agreement {{ s.week.reviewer_kappa.po | pct(0) }}</p>
+  </article>
+</section>
+
+<section class="panel decision">
+  <h2>Priority order vs arrival order: a trade-off</h2>
+  <p>The same week was replayed twice with identical reports, handling times and staff: once in priority order, once first in, first out.</p>
+  <div class="table-wrap">
+  <table>
+    <caption>Priority order vs first in, first out. Waits are report-to-decision percentiles among decided items. SLA rates are among eligible items (decided, or open past target).</caption>
+    <thead><tr><th scope="col">Measure</th><th scope="col" class="num">Priority</th><th scope="col" class="num">FIFO</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Severity 3–4 items ({{ pr.severe_n }} reported): median wait</th><td class="num">{{ pr.severe_median_h | hours }}</td><td class="num">{{ ff.severe_median_h | hours }}</td></tr>
+      <tr><th scope="row">Severity 3–4 items: 90th percentile wait</th><td class="num">{{ pr.severe_p90_h | hours }}</td><td class="num">{{ ff.severe_p90_h | hours }}</td></tr>
+      <tr><th scope="row">Urgent queue SLA met</th><td class="num">{{ pr.urgent_sla | pct }}</td><td class="num">{{ ff.urgent_sla | pct }}</td></tr>
+      <tr><th scope="row">Specialist queue SLA met</th><td class="num">{{ pr.specialist_sla | pct }}</td><td class="num">{{ ff.specialist_sla | pct }}</td></tr>
+      <tr><th scope="row">Standard queue: median wait</th><td class="num">{{ pr.standard_median_h | hours }}</td><td class="num">{{ ff.standard_median_h | hours }}</td></tr>
+      <tr><th scope="row">Standard queue: 90th percentile wait</th><td class="num">{{ pr.standard_p90_h | hours }}</td><td class="num">{{ ff.standard_p90_h | hours }}</td></tr>
+      <tr><th scope="row">Unresolved at week end</th><td class="num">{{ pr.unresolved }}</td><td class="num">{{ ff.unresolved }}</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Priority order meets the urgent SLA {{ pr.urgent_sla | pct }} of the time against {{ ff.urgent_sla | pct }} for FIFO. The standard queue pays: its 90th-percentile wait among decided items rises to {{ pr.standard_p90_h | hours }} from {{ ff.standard_p90_h | hours }}.</p>
+  {% if pr.severe_p90_h is not none and ff.severe_p90_h is not none and pr.severe_p90_h > ff.severe_p90_h %}
+  <p>Priority order is not better everywhere. For severity 3–4 items the median wait drops ({{ pr.severe_median_h | hours }} against {{ ff.severe_median_h | hours }}), but the 90th-percentile wait rises ({{ pr.severe_p90_h | hours }} against {{ ff.severe_p90_h | hours }}). A likely cause, not measured here: lower-priority items inside the specialist queue are passed over until their age bonus catches up.</p>
+  {% endif %}
+  <p>Neither order fixes the specialist queue: it meets its target {{ pr.specialist_sla | pct }} of the time under priority order. The simulated rota has no specialist on shift between 00:00 and 08:00, which is the likely reason; this run does not test night cover.</p>
+  <p class="call"><strong>Next experiment.</strong> Rerun the week with night specialist cover and trace the passed-over items before changing routing rules. These numbers come from a simulation; they show the mechanism, not this team's real volumes.</p>
+</section>
+
+<section class="panel">
+  <h2>Backlog by age, every hour of the week</h2>
+  <p class="sub">Open items in human queues at the end of each hour, priority order. Peak: {{ h.peak_total }} items.</p>
+  <figure>
+    <svg viewBox="-44 -26 900 266" role="img" aria-labelledby="bl-title">
+      <title id="bl-title">Stacked bars of open items per hour, split by age: under 4 hours, 4 to 24 hours, over 24 hours</title>
+      {% for t in [0, 0.5, 1] %}
+      <line class="gridline" x1="0" x2="840" y1="{{ 200 - t * 200 }}" y2="{{ 200 - t * 200 }}"/>
+      <text class="axis" x="-8" y="{{ 204 - t * 200 }}" text-anchor="end">{{ (t * y_top) | int }}</text>
+      {% endfor %}
+      {% for b in bars %}<rect x="{{ b.x }}" y="{{ b.y }}" width="4.5" height="{{ b.h }}" fill="{{ b.fill }}"><title>{{ b.tip }}</title></rect>{% endfor %}
+      {% for d in ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] %}
+      <text class="axis" x="{{ loop.index0 * 120 + 60 }}" y="222" text-anchor="middle">{{ d }}</text>
+      {% endfor %}
+      <text class="axis" x="-40" y="-14">Open items</text>
+    </svg>
+    <ul class="legend">{% for label, colour in age %}<li><span class="swatch" style="background: {{ colour }}"></span>{{ label }}</li>{% endfor %}</ul>
+  </figure>
+  <details>
+    <summary>Show as table</summary>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Hour</th><th scope="col" class="num">Under 4 h</th><th scope="col" class="num">4–24 h</th><th scope="col" class="num">Over 24 h</th></tr></thead>
+      <tbody>{% for b in s.week.backlog %}<tr><td>{{ b.at.strftime("%a %H:%M") }}</td><td class="num">{{ b.under_4h }}</td><td class="num">{{ b.h4_to_24 }}</td><td class="num">{{ b.over_24h }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </details>
+</section>
+
+<section class="panel">
+  <h2>SLA by queue</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Queue</th><th scope="col" class="num">Target</th><th scope="col" class="num">Eligible</th><th scope="col" class="num">Met</th><th scope="col" class="num">Median wait</th><th scope="col" class="num">90th pct wait</th><th scope="col" class="num">Open at week end</th></tr></thead>
+    <tbody>{% for q in s.week.sla %}<tr><th scope="row">{{ q.queue }}</th><td class="num">{{ q.target_h | int }} h</td><td class="num">{{ "{:,}".format(q.eligible) }}</td><td class="num">{{ q.attainment | pct }}</td><td class="num">{{ q.median_h | hours }}</td><td class="num">{{ q.p90_h | hours }}</td><td class="num">{{ q.open_at_week_end }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="sub">Eligible: decided during the week, or still open and already past target. Open items inside their target are left out because their outcome is unknown.</p>
+</section>
+
+<section class="panel">
+  <h2>Classifier false positives by identity mention</h2>
+  {% if h.fpr_top and h.fpr_none %}
+  <p>Real data, not simulated. Among {{ "{:,}".format(h.fpr_all.negatives) }} test comments that the crowd did <em>not</em> rate as violating any clause, the classifier flags {{ h.fpr_none.fpr | pct }} of comments that mention no identity, and {{ h.fpr_top.fpr | pct }} of comments that mention the <strong>{{ h.fpr_top.subgroup }}</strong> group. Automatic removal on these signals would fall hardest on comments that mention these groups.</p>
+  {% endif %}
+  <p class="call"><strong>Policy consequence.</strong> v1 has no automatic removal: a signal only routes an item to a person, and auto-close (closing the report, not removing content) applies only to single reports with computed severity 0 and every signal at or below 0.2.</p>
+  <div class="dotplot" role="img" aria-labelledby="fpr-title">
+    <span id="fpr-title" class="visually-hidden">False-positive rate per identity group with 95% intervals</span>
+    {% for f in s.subgroup_fpr %}
+    <div class="dotrow" title="{{ f.subgroup }}: {{ f.fpr | pct }} (95% CI {{ f.lo | pct }}–{{ f.hi | pct }}, n = {{ '{:,}'.format(f.negatives) }})">
+      <span class="dotlabel">{{ f.subgroup }}</span>
+      <div class="track">
+        <span class="whisker" style="left: {{ (f.lo / fpr_max * 100) | round(2) }}%; width: {{ ((f.hi - f.lo) / fpr_max * 100) | round(2) }}%"></span>
+        <span class="dot{% if f.subgroup in ['all comments', 'no identity'] %} ref{% endif %}" style="left: {{ (f.fpr / fpr_max * 100) | round(2) }}%"></span>
+      </div>
+      <span class="dotvalue">{{ f.fpr | pct }}</span>
+    </div>
+    {% endfor %}
+    <div class="dotrow ticks" aria-hidden="true"><span></span><div class="ticklabels">{% for i in range(6) %}<span>{{ (fpr_max * i / 5 * 100) | round(0) | int }}%</span>{% endfor %}</div><span></span></div>
+  </div>
+  <p class="sub">Blue dots: reference rows. A comment counts for a group when at least half of the identity raters said it mentions that group.</p>
+  <details>
+    <summary>Show as table</summary>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Group</th><th scope="col" class="num">Non-violating comments</th><th scope="col" class="num">Flagged</th><th scope="col" class="num">FPR</th><th scope="col" class="num">95% CI</th></tr></thead>
+      <tbody>{% for f in s.subgroup_fpr %}<tr><th scope="row">{{ f.subgroup }}</th><td class="num">{{ "{:,}".format(f.negatives) }}</td><td class="num">{{ "{:,}".format(f.false_positives) }}</td><td class="num">{{ f.fpr | pct }}</td><td class="num">{{ f.lo | pct }}–{{ f.hi | pct }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </details>
+</section>
+
+<section class="panel">
+  <h2>Policy assistant (mock)</h2>
+  {% set a = s.week.assistant %}
+  <p>The assistant suggests an action and cites policy clauses; a person decides. The v1 mock reads the classifier signals. On {{ "{:,}".format(a.n) }} decided human-queue items it matches the crowd-label answer {{ a.agree_with_truth | pct }} of the time (κ {{ a.kappa_vs_truth.kappa | num }}). It escalates {{ a.escalation_rate | pct }} of items; on the rest it matches {{ a.agree_when_confident | pct }}. That is the baseline a real LLM assistant would have to beat, scored the same way.</p>
+</section>
+
+<section class="panel">
+  <h2>What this does not show</h2>
+  <ul class="limits">
+    <li>Traffic, staffing, handling times, reviewer mistakes and appeals are synthetic. The queue logic is real; the volumes are not anyone's production data.</li>
+    <li>"Truth" is the Civil Comments crowd label (at least half of raters), which is itself noisy, especially near the threshold.</li>
+    <li>SLA clocks run in wall-clock hours; business hours and pauses are not modelled. QA double reviews are assumed to use no queue capacity.</li>
+    <li>Appeals are filed against 20% of removals and decided by applying the policy to the crowd label. The overturn rate is the share of appealed removals reversed, among appeals decided within the week, not an error rate over all first reviews.</li>
+    <li>The classifier is a TF-IDF logistic regression trained here. Its subgroup false-positive pattern is real for this model; other models will differ.</li>
+  </ul>
+</section>
+
+<section class="manifest">
+  <h2>Run manifest</h2>
+  <p>triagedesk {{ s.manifest.triagedesk_version }} · commit {{ s.manifest.git_commit or "n/a" }} · {{ s.manifest.created_utc }} · seed {{ s.manifest.seed }} · policy {{ s.manifest.policy_version }} · classifier trained on {{ "{:,}".format(s.manifest.n_train_sample) }} train comments, scored on {{ "{:,}".format(s.manifest.n_scored) }} test comments.</p>
+  <p>Data: <a href="https://huggingface.co/datasets/{{ s.manifest.dataset_repo }}">{{ s.manifest.dataset_repo }}</a> at <code>{{ s.manifest.dataset_revision[:10] }}</code>, sha256 <code>{{ s.manifest.dataset_sha256[:12] }}…</code>. CivilComments (Borkan et al., 2019) as released in WILDS (Koh et al., 2021), CC0.</p>
+</section>
+</main>
+</body>
+</html>

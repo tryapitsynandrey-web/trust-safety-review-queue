@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TriageDesk review console</title>
+  <style>{% include "console.css" %}</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="page-width">
+      <div class="eyebrow">Trust &amp; safety / Sample review</div>
+      <h1>TriageDesk review console</h1>
+      <p class="intro">Explore a priority queue, inspect policy signals, and try reviewer decisions.</p>
+      <p class="content-warning"><strong>Content warning:</strong> Items are real public comments from Civil Comments and may be offensive. Text of severity 3–4 items is blurred until you choose to show it.</p>
+      <div class="demo-note"><span class="demo-badge">Demo</span><span>Decisions you make here are stored only in this browser (localStorage) and are not part of any KPI.</span></div>
+    </div>
+  </header>
+  <main class="page-width">
+    <div class="toolbar">
+      <div>
+        <h2 class="toolbar-title">Review queue</h2>
+        <p id="decision-count" class="muted">You decided 0 of 0 (demo)</p>
+      </div>
+      <button id="clear-decisions" class="button button-quiet" type="button">Clear my demo decisions</button>
+    </div>
+    <nav class="filter-bar" aria-label="Queue filters">
+      <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-button" data-filter="urgent" aria-pressed="false">Urgent</button>
+      <button type="button" class="filter-button" data-filter="specialist" aria-pressed="false">Specialist</button>
+      <button type="button" class="filter-button" data-filter="standard" aria-pressed="false">Standard</button>
+      <button type="button" class="filter-button" data-filter="auto_close" aria-pressed="false">Auto-closed</button>
+    </nav>
+    <div id="status" class="status-message" hidden></div>
+    <div class="workbench">
+      <section class="queue-panel" aria-labelledby="queue-heading">
+        <div class="panel-heading"><h2 id="queue-heading">Items</h2><span id="queue-total" class="mono muted"></span></div>
+        <div id="queue-list" class="queue-list"></div>
+      </section>
+      <section class="detail-panel" aria-labelledby="detail-heading">
+        <div id="item-card"></div>
+      </section>
+    </div>
+    <p class="shortcut-legend"><strong>Shortcuts:</strong> <kbd>r</kbd> Remove · <kbd>l</kbd> Label · <kbd>n</kbd> No action · <kbd>e</kbd> Escalate · <kbd>a</kbd> Accept suggestion · <kbd>j</kbd> / <kbd>↓</kbd> Next · <kbd>k</kbd> / <kbd>↑</kbd> Previous</p>
+    <p id="announcement" class="visually-hidden" role="status" aria-live="polite"></p>
+  </main>
+  <script type="application/json" id="console-data">{{ payload | tojson }}</script>
+  <script>{% include "console.js" %}</script>
+</body>
+</html>
